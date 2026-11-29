@@ -4,6 +4,10 @@
 
 **Cómo usarlo:** primero entendé las puertas y reglas; después practicá pasar entre circuito, expresión y tabla; por último trabajá conversiones y dispositivos. Los temas a continuación siguen la planilla, no son una predicción de lo que va a tomar el docente.
 
+**Aclaración al contrastar con las clases grabadas:** la planilla es orientativa y no coincide necesariamente con el ritmo real. En la [clase del 8 de octubre](https://www.youtube.com/watch?v=6YOUF4gncW4), el profesor dice al comenzar que el primer parcial incluye lo explicado hasta ese día, menciona multiplexores, demultiplexores y codificadores, y plantea que **probablemente dejaría la ALU para el segundo parcial**. Esto es una intención expresada al comienzo, no una verificación de todo lo sucedido después en la clase. La sección 10 se conserva por figurar en la planificación, pero debe tomarse como **complementaria y de alcance por confirmar**, no como contenido confirmado del primer parcial de esta cursada. Tampoco se verificó aquí cuándo se explicaron los buses. Priorizá las secciones 2 a 9 y contrastá el límite con el material o indicación final del docente.
+
+Las grabaciones identificadas antes del parcial son del 20 y 27 de agosto; 3, 10 (dos partes), 17 y 24 de septiembre; y 1 y 8 de octubre. Sus fechas no equivalen automáticamente a los números de clase de la planilla. Esta comparación se basa en fragmentos disponibles de transcripciones automáticas, no en la revisión completa de las grabaciones ni de todos sus diagramas.
+
 ## 1. Computadora e información
 
 ### Componentes principales
@@ -214,7 +218,7 @@ El **MUX** selecciona una de varias entradas de datos y la envía a una salida. 
 
 El **DEMUX** lleva una entrada D a una de varias salidas según los selectores; en un 1 a 4 activo alto las restantes salen 0. Por ejemplo con S1 S0=10, `Y2=D` y `Y0=Y1=Y3=0`. Ambos pueden construirse con decodificador y AND; el MUX además reúne las vías con OR. Para `2^n` vías se necesitan n selectores.
 
-## 10. ALU, buses y memoria direccionable
+## 10. Complemento: ALU, buses y memoria direccionable (alcance por confirmar)
 
 La **ALU** es un bloque que realiza operaciones aritméticas y lógicas sobre operandos según señales de control. En una ALU sencilla de 1 bit pueden entrar A, B, carry de entrada y bits de selección; puede entregar resultado, carry y/o indicador de igualdad. Cada diseño define sus operaciones y códigos: no memorices una combinación de control sin la tabla de la ALU dada. Varias etapas pueden operar sobre palabras más anchas. En los videos se muestra una ALU didáctica y también un integrado 74181: sus convenciones de modo no son necesariamente iguales.
 
