@@ -4,7 +4,7 @@
 
 **Cómo usarlo:** primero entendé las puertas y reglas; después practicá pasar entre circuito, expresión y tabla; por último trabajá conversiones y dispositivos. Los temas a continuación siguen la planilla, no son una predicción de lo que va a tomar el docente.
 
-**Aclaración al contrastar con las clases grabadas:** la planilla es orientativa y no coincide necesariamente con el ritmo real. En la [clase del 8 de octubre](https://www.youtube.com/watch?v=6YOUF4gncW4), el profesor dice al comenzar que el primer parcial incluye lo explicado hasta ese día, menciona multiplexores, demultiplexores y codificadores, y plantea que **probablemente dejaría la ALU para el segundo parcial**. Esto es una intención expresada al comienzo, no una verificación de todo lo sucedido después en la clase. La sección 10 se conserva por figurar en la planificación, pero debe tomarse como **complementaria y de alcance por confirmar**, no como contenido confirmado del primer parcial de esta cursada. Tampoco se verificó aquí cuándo se explicaron los buses. Priorizá las secciones 2 a 9 y contrastá el límite con el material o indicación final del docente.
+**Alcance corregido:** según tu aclaración, ALU y buses corresponden al **segundo parcial**; por eso se retiraron de este resumen y se conservaron como complemento separado. La planilla es orientativa y el ritmo real puede variar. En la [clase del 8 de octubre](https://www.youtube.com/watch?v=6YOUF4gncW4), el profesor menciona que entran los temas explicados hasta ese día, incluidos multiplexores, demultiplexores y codificadores. No se revisó toda la grabación ni todos los diagramas.
 
 Las grabaciones identificadas antes del parcial son del 20 y 27 de agosto; 3, 10 (dos partes), 17 y 24 de septiembre; y 1 y 8 de octubre. Sus fechas no equivalen automáticamente a los números de clase de la planilla. Esta comparación se basa en fragmentos disponibles de transcripciones automáticas, no en la revisión completa de las grabaciones ni de todos sus diagramas.
 
@@ -218,25 +218,7 @@ El **MUX** selecciona una de varias entradas de datos y la envía a una salida. 
 
 El **DEMUX** lleva una entrada D a una de varias salidas según los selectores; en un 1 a 4 activo alto las restantes salen 0. Por ejemplo con S1 S0=10, `Y2=D` y `Y0=Y1=Y3=0`. Ambos pueden construirse con decodificador y AND; el MUX además reúne las vías con OR. Para `2^n` vías se necesitan n selectores.
 
-## 10. Complemento: ALU, buses y memoria direccionable (alcance por confirmar)
-
-La **ALU** es un bloque que realiza operaciones aritméticas y lógicas sobre operandos según señales de control. En una ALU sencilla de 1 bit pueden entrar A, B, carry de entrada y bits de selección; puede entregar resultado, carry y/o indicador de igualdad. Cada diseño define sus operaciones y códigos: no memorices una combinación de control sin la tabla de la ALU dada. Varias etapas pueden operar sobre palabras más anchas. En los videos se muestra una ALU didáctica y también un integrado 74181: sus convenciones de modo no son necesariamente iguales.
-
-Un **bus** agrupa líneas para comunicar componentes. En el modelo básico:
-
-- **Direcciones:** el procesador o dispositivo maestro indica qué posición/dispositivo acceder; normalmente sale del maestro.
-- **Datos:** transporta el dato leído o escrito; puede ser bidireccional.
-- **Control:** señales que coordinan lectura, escritura, habilitación y respuesta; distintas líneas pueden tener distintos sentidos y polaridades.
-
-Lectura simplificada: el maestro coloca la dirección y solicita lectura; el dispositivo seleccionado presenta el dato. Escritura: coloca dirección y dato y solicita escritura; el dispositivo seleccionado lo guarda. Los detalles temporales y señales reales dependen del hardware. El espacio de direcciones puede incluir dispositivos de E/S mapeados en memoria, y algunas arquitecturas también usan espacio de E/S separado.
-
-### Capacidad máxima teórica
-
-Con **n líneas de dirección independientes**, se pueden distinguir `2^n` direcciones. La capacidad es `2^n × tamaño de cada unidad direccionable`. Si cada dirección corresponde a **1 byte**, n=16 implica 65.536 B = 64 KiB; n=32 implica 2^32 B = 4 GiB. Si cada dirección corresponde a una palabra de 2 bytes, con 16 bits de dirección serían 128 KiB. El ancho del **bus de datos** indica cuántos bits se transfieren en una operación básica, no determina por sí solo cuántas direcciones existen.
-
-Es un máximo del modelo: la RAM realmente utilizable también depende del procesador, placa, memoria instalada, espacio reservado para E/S y sistema operativo. Bits de registros, direcciones virtuales y líneas físicas no tienen por qué coincidir.
-
-## 11. Lista de repaso y práctica
+## 10. Lista de repaso y práctica
 
 Antes del examen verificá que podés, sin mirar:
 
@@ -246,7 +228,6 @@ Antes del examen verificá que podés, sin mirar:
 4. Convertir enteros y fracciones entre bases, agrupar bits en octal/hexadecimal y reconocer una fracción periódica.
 5. Representar positivos y negativos en signo y magnitud, Ca1 y Ca2; hacer sumas, restas, reconocer carry y overflow y expresar el rango según el ancho.
 6. Explicar comparador, medio sumador y sumador completo; calcular las salidas de un codificador, decodificador, MUX o DEMUX e identificar sus controles.
-7. Explicar ALU y buses; calcular direcciones y capacidad indicando el tamaño de la unidad direccionable.
 
 ### Mini práctica propia con respuesta
 
@@ -255,10 +236,9 @@ Antes del examen verificá que podés, sin mirar:
 - **Bases:** `(2F)₁₆=2×16+15=47` decimal = `(101111)₂`.
 - **Ca2:** en 8 bits −6: +6=`00000110`; invertir `11111001`; sumar 1 → `11111010`.
 - **MUX:** selector 10, D2=0 → salida 0 aunque alguna otra entrada valga 1.
-- **Memoria:** 20 bits de dirección y 1 byte por dirección → 2^20 bytes = 1 MiB teórico.
 
 ## Fuentes y límites
 
-La [planilla de clases](https://docs.google.com/spreadsheets/d/1l4R49W3JHA1ugmqdzCcN6ivmUj7He5uAebSBs6_3Q30/edit) fija el alcance y enlaza los videos de cada tema. Como guías de repaso: [compuertas y arquitectura](https://www.youtube.com/playlist?list=PL4LXesmQ32Ndnk5OAgcHgnUTNFx15hZqK), [conversiones](https://www.youtube.com/playlist?list=PL4LXesmQ32NdakgV5gHC53HUM3-Z5B30z), [suma de productos](https://youtu.be/pzXrKvOEhRA), [producto de sumas](https://youtu.be/6pIMyPRftgs), [Ca2](https://youtu.be/yOjGfjeq3Uo), [sumador](https://youtu.be/OpM5OCppxEs), [MUX](https://youtu.be/YoEfagRfIzM) y [buses](https://youtu.be/VhIUjWl95HY).
+La [planilla de clases](https://docs.google.com/spreadsheets/d/1l4R49W3JHA1ugmqdzCcN6ivmUj7He5uAebSBs6_3Q30/edit) orienta los temas y enlaza los videos; se ajustó el alcance según la aclaración del estudiante. Como guías de repaso: [compuertas y arquitectura](https://www.youtube.com/playlist?list=PL4LXesmQ32Ndnk5OAgcHgnUTNFx15hZqK), [conversiones](https://www.youtube.com/playlist?list=PL4LXesmQ32NdakgV5gHC53HUM3-Z5B30z), [suma de productos](https://youtu.be/pzXrKvOEhRA), [producto de sumas](https://youtu.be/6pIMyPRftgs), [Ca2](https://youtu.be/yOjGfjeq3Uo), [sumador](https://youtu.be/OpM5OCppxEs) y [MUX](https://youtu.be/YoEfagRfIzM).
 
 Se consultaron títulos y transcripciones disponibles de los videos; algunas transcripciones son incompletas o automáticas y ciertos ejercicios dependen de diagramas que no se pudieron reconstruir con seguridad. Por eso los ejemplos de esta guía son propios y no reemplazan los enunciados originales. La planilla enumera firmware y software, pero la exportación consultada no mostró una URL explícita para esa fila; la explicación es conceptual. La lista «Partes PC» contiene también reparación y mantenimiento: se resume aquí la función general de los componentes, sin atribuir cada procedimiento de reparación al temario evaluado.
