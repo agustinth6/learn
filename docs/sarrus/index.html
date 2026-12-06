@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método Sarrus — paso a paso</title>
+<style>
+  :root{
+    --teal:#0d4f5c; --teal-d:#08323a; --teal-l:#e8f2f3;
+    --gold:#d99a2b; --ink:#1b2430; --grey:#6b7785; --line:#dfe6ea;
+    --pos:#1d7a5f; --neg:#b3402f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f7f9;color:var(--ink);
+       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       line-height:1.55}
+  header{background:linear-gradient(135deg,var(--teal-d),var(--teal));color:#fff;padding:34px 20px 30px}
+  .wrap{max-width:980px;margin:0 auto}
+  .tag{display:inline-block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+       background:rgba(255,255,255,.16);padding:5px 10px;border-radius:5px;font-weight:700}
+  header h1{margin:12px 0 6px;font-size:31px;line-height:1.2}
+  header p{margin:0;color:#cfe3e6;font-size:15px;max-width:46em}
+  main{max-width:980px;margin:0 auto;padding:26px 20px 60px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:0 0 18px;
+        box-shadow:0 1px 2px rgba(16,40,50,.05)}
+  h2{font-size:19px;color:var(--teal-d);margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--teal)}
+  h3{font-size:15px;color:var(--teal);margin:18px 0 8px}
+  p{margin:8px 0}
+  .lead{color:var(--grey);font-size:14.5px}
+
+  /* ---------- grilla de la matriz ---------- */
+  .gridwrap{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;justify-content:center}
+  .grid{display:grid;grid-template-columns:repeat(3,74px);gap:7px}
+  .cell{height:58px;display:flex;align-items:center;justify-content:center;
+        border:1px solid var(--line);border-radius:8px;background:#fff;font-size:18px;
+        font-weight:600;font-variant-numeric:tabular-nums;transition:.14s}
+  .cell.rep{background:#f3f7f9;color:#8494a1;border-style:dashed;font-weight:500}
+  .cell input{width:100%;height:100%;border:0;background:transparent;text-align:center;
+              font:inherit;color:inherit;outline:none;border-radius:8px}
+  .cell:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,154,43,.18);background:#fffdf6}
+  .cell.d1{background:#e6f0fb;border-color:#8fb6dd}
+  .cell.d2{background:#eaf7ee;border-color:#8cc9a4}
+  .cell.d3{background:#fdf1e0;border-color:#e0bb85}
+  .cell.s1{background:#fbe9ec;border-color:#dda2ac}
+  .cell.s2{background:#f0eafb;border-color:#b3a2dd}
+  .cell.s3{background:#e6f6f5;border-color:#8fcfc9}
+  .cell.zero{color:#b3bec7}
+
+  .bracket{font-size:64px;line-height:1;color:#c7d3da;font-weight:300;user-select:none}
+  .legend{font-size:12.5px;color:var(--grey);margin-top:10px;text-align:center}
+  .legend b{color:var(--ink)}
+
+  /* ---------- controles ---------- */
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 0}
+  button{font:inherit;font-size:13.5px;font-weight:600;padding:9px 15px;border-radius:8px;
+         border:1px solid var(--line);background:#fff;color:var(--teal-d);cursor:pointer;transition:.14s}
+  button:hover{border-color:var(--teal);background:var(--teal-l)}
+  button.primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+  button.primary:hover{background:var(--teal-d)}
+  button.ghost{color:var(--grey)}
+  .hint{font-size:12.5px;color:var(--grey);margin-left:auto}
+
+  /* ---------- diagonales ---------- */
+  table.diag{width:100%;border-collapse:collapse;margin-top:6px;font-size:14px}
+  table.diag th{text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
+                color:var(--grey);font-weight:700;padding:7px 10px;border-bottom:1px solid var(--line)}
+  table.diag td{padding:8px 10px;border-bottom:1px solid #eef2f5;font-variant-numeric:tabular-nums}
+  table.diag tr:last-child td{border-bottom:0}
+  .sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:baseline}
+  .prod{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:#3c4a57}
+  .val{font-weight:700;text-align:right}
+  .val.pos{color:var(--pos)} .val.neg{color:var(--neg)}
+  .subrow td{background:#f8fafb;font-weight:700}
+
+  /* ---------- resultado ---------- */
+  .result{margin-top:18px;border-left:4px solid var(--teal);background:var(--teal-l);
+          padding:14px 18px;border-radius:0 9px 9px 0;font-size:15px}
+  .result .big{font-size:22px;font-weight:800;color:var(--teal-d);font-variant-numeric:tabular-nums}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .note{background:#fff9ec;border:1px solid #f0dcb4;border-radius:9px;padding:13px 16px;
+        font-size:13.8px;margin-top:16px}
+  .note b{color:#8a5a09}
+  ul.clean{margin:8px 0;padding-left:20px}
+  ul.clean li{margin:6px 0}
+  .kbd{background:#eef2f5;border:1px solid var(--line);border-radius:4px;padding:1px 5px;
+       font-family:ui-monospace,monospace;font-size:12px}
+  footer{text-align:center;color:var(--grey);font-size:12.5px;padding:0 20px 40px}
+  @media(max-width:620px){
+    header h1{font-size:24px}
+    .grid{grid-template-columns:repeat(3,60px)}
+    .cell{height:50px;font-size:16px}
+    .bracket{display:none}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="tag">Determinantes · 3×3</span>
+  <h1>Método Sarrus, paso a paso</h1>
+  <p>Repetís las dos primeras filas abajo, leés tres diagonales «de izquierda para abajo» y tres
+     «de derecha para abajo», y restás los dos grupos. Cambiá los números y mirá cómo se mueven
+     las seis diagonales en vivo.</p>
+</div></header>
+
+<main>
+  <section class="card">
+    <h2>1. Armá el bloque de cinco filas</h2>
+    <p class="lead">Escribí tu matriz de 3×3. Las dos filas grises de abajo son copias de la primera y la
+       segunda: no son parte de la matriz, solo sirven para que las diagonales se puedan leer enteras.</p>
+
+    <div class="gridwrap" style="margin-top:18px">
+      <div class="bracket" aria-hidden="true">[</div>
+      <div class="grid" id="grid"></div>
+      <div class="bracket" aria-hidden="true">]</div>
+    </div>
+
+    <div class="legend">
+      <b>↘</b> grupo que se suma:
+      <span class="sw" style="background:#e6f0fb;border:1px solid #8fb6dd"></span>diag. 1
+      <span class="sw" style="background:#eaf7ee;border:1px solid #8cc9a4"></span>diag. 2
+      <span class="sw" style="background:#fdf1e0;border:1px solid #e0bb85"></span>diag. 3
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <b>↙</b> grupo que se resta:
+      <span class="sw" style="background:#fbe9ec;border:1px solid #dda2ac"></span>diag. 4
+      <span class="sw" style="background:#f0eafb;border:1px solid #b3a2dd"></span>diag. 5
+      <span class="sw" style="background:#e6f6f5;border:1px solid #8fcfc9"></span>diag. 6
+    </div>
+
+    <div class="controls">
+      <button class="primary" id="btnStep">Resaltar una por una</button>
+      <button id="btnAll">Ver todas</button>
+      <button id="btnExample">Ejemplo</button>
+      <button class="ghost" id="btnClear">Vaciar</button>
+      <span class="hint">Enter en un casillero pasa al siguiente</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>2. Los seis productos</h2>
+    <p class="lead">Cada fila es una diagonal. Fijate que todas las flechas ↘ arrancan en la columna 1
+       y todas las ↙ en la columna 3, y que ninguna se sale del bloque de cinco filas.</p>
+    <table class="diag">
+      <thead><tr><th style="width:26%">Diagonal</th><th style="width:44%">Producto</th><th style="width:30%;text-align:right">Resultado</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+
+    <div class="result" id="result"></div>
+  </section>
+
+  <section class="card">
+    <h2>3. Lo que suele salir mal</h2>
+    <ul class="clean">
+      <li><b>Los signos.</b> Poné paréntesis en cada grupo antes de restar:
+          <span class="mono">(suma ↘) − (suma ↙)</span>. Si el segundo grupo da negativo, la resta
+          termina sumando, y ahí es donde se pierden los puntos.</li>
+      <li><b>El cero no se saltea.</b> El producto da 0 y se escribe igual: ocupa su lugar en la suma.</li>
+      <li><b>El orden de los productos no cambia nada.</b> Empezar por la diagonal 3 o por la 6 da el
+          mismo número; lo único que importa es que cada diagonal tenga sus tres factores correctos
+          y que se reste el grupo que va «de derecha para abajo».</li>
+      <li><b>No mezcles los grupos.</b> Las tres que bajan hacia la derecha van juntas y se suman;
+          las tres que bajan hacia la izquierda van juntas y se restan.</li>
+      <li><b>En el parcial</b> hay que mostrar las dos filas agregadas y los productos: se corrige el
+          desarrollo, no solo el resultado.</li>
+    </ul>
+    <div class="note">
+      <b>Para 4×4 o más, Sarrus no sirve:</b> ahí va Laplace (matriz de signos + elegir la fila o
+      columna con más ceros).
+    </div>
+  </section>
+</main>
+
+<footer>
+  Elementos de Análisis Matemático · IFTS N.º 11 · Docente: Karina Arceri<br>
+  <span style="font-size:11.5px">Versión web del apunte · también disponible como
+  <a href="../Resumen_Analisis_Matematico.pdf" style="color:#0d4f5c">PDF de 18 páginas</a></span>
+</footer>
+
+<script>
+const KEYS = ['d1','d2','d3','s1','s2','s3'];
+const EXAMPLE = [3,1,2, 0,2,1, 1,0,4];
+
+let vals = EXAMPLE.slice();
+let step = -1;      // -1 = todas visibles
+let timer = null;
+
+function readInputs(){
+  document.querySelectorAll('#grid input').forEach((inp,i)=>{
+    const n = parseFloat(String(inp.value).replace(',','.'));
+    vals[i] = isNaN(n) ? 0 : n;
+  });
+}
+
+function fmt(n){
+  const r = Math.round(n*1e6)/1e6;
+  return Number.isInteger(r) ? String(r) : r.toLocaleString('es-AR',{maximumFractionDigits:4});
+}
+
+function buildGrid(){
+  const g = document.getElementById('grid');
+  g.innerHTML = '';
+  for(let r=0;r<5;r++){
+    const src = r % 3;                    // fila 3 = fila 0, fila 4 = fila 1
+    for(let c=0;c<3;c++){
+      const d = document.createElement('div');
+      d.className = 'cell' + (r>2 ? ' rep' : '');
+      d.dataset.r = r; d.dataset.c = c;
+      if(r<3){
+        const inp = document.createElement('input');
+        inp.value = fmt(vals[r*3+c]);
+        inp.inputMode = 'decimal';
+        inp.setAttribute('aria-label', `elemento fila ${r+1} columna ${c+1}`);
+        inp.addEventListener('input', ()=>{ readInputs(); paint(); });
+        inp.addEventListener('keydown', e=>{
+          if(e.key === 'Enter'){ e.preventDefault(); nextCell(inp); }
+        });
+        d.appendChild(inp);
+      } else {
+        d.textContent = fmt(vals[src*3+c]);
+      }
+      g.appendChild(d);
+    }
+  }
+}
+
+function nextCell(inp){
+  const all = [...document.querySelectorAll('#grid input')];
+  const i = all.indexOf(inp);
+  if(i > -1 && i < all.length-1) all[i+1].focus();
+}
+
+/* las seis diagonales, sobre el bloque de 5 filas */
+function diagonals(){
+  const at = (r,c)=> vals[(r%3)*3 + c];
+  const down = [], up = [];
+  for(let k=0;k<3;k++) down.push([at(k,0), at(k+1,1), at(k+2,2)]);   // ↘ desde columna 0
+  for(let k=0;k<3;k++) up.push(  [at(k,2), at(k+1,1), at(k+2,0)]);   // ↙ desde columna 2
+  return {down, up};
+}
+
+function cellAt(r,c){ return document.querySelector(`#grid .cell[data-r="${r}"][data-c="${c}"]`); }
+
+function paint(){
+  const {down, up} = diagonals();
+  const sets = [];
+  for(let k=0;k<3;k++) sets.push({cls:'d'+(k+1), cells:[[k,0],[k+1,1],[k+2,2]], t:down[k], sign:+1});
+  for(let k=0;k<3;k++) sets.push({cls:'s'+(k+1), cells:[[k,2],[k+1,1],[k+2,0]], t:up[k],   sign:-1});
+
+  // limpiar
+  document.querySelectorAll('#grid .cell').forEach(c=>{
+    c.classList.remove(...KEYS); c.style.outline='';
+  });
+
+  // refrescar las dos filas copiadas
+  document.querySelectorAll('#grid .cell.rep').forEach(el=>{
+    const r = +el.dataset.r, c = +el.dataset.c;
+    el.textContent = fmt(vals[(r % 3) * 3 + c]);
+  });
+
+  // pintar la diagonal activa (o todas)
+  sets.forEach((s,i)=>{
+    if(step === -1 || step === i){
+      s.cells.forEach(([r,c])=>{ const el = cellAt(r,c); if(el) el.classList.add(s.cls); });
+    }
+  });
+
+  // tabla
+  const tb = document.getElementById('tbody');
+  tb.innerHTML = '';
+  let sumDown = 0, sumUp = 0;
+
+  sets.forEach((s,i)=>{
+    const [a,b,c] = s.t;
+    const p = a*b*c;
+    if(s.sign > 0) sumDown += p; else sumUp += p;
+
+    const tr = document.createElement('tr');
+    if(step === i) tr.style.background = '#fffdf3';
+    tr.innerHTML = `
+      <td><span class="sw"></span>${s.sign>0?'↘':'↙'} diagonal ${i+1}</td>
+      <td class="prod">(${fmt(a)}) · (${fmt(b)}) · (${fmt(c)})</td>
+      <td class="val ${p<0?'neg':(p>0?'pos':'')}">${fmt(p)}</td>`;
+    const sw = tr.querySelector('.sw');
+    const colors = ['#e6f0fb','#eaf7ee','#fdf1e0','#fbe9ec','#f0eafb','#e6f6f5'];
+    const borders= ['#8fb6dd','#8cc9a4','#e0bb85','#dda2ac','#b3a2dd','#8fcfc9'];
+    sw.style.background = colors[i]; sw.style.border = '1px solid ' + borders[i];
+    tb.appendChild(tr);
+
+    if(i === 2 || i === 5){
+      const sub = document.createElement('tr');
+      sub.className = 'subrow';
+      const total = i === 2 ? sumDown : sumUp;
+      sub.innerHTML = `<td>${i===2?'Suma ↘':'Suma ↙'}</td><td class="prod" style="color:#6b7785">${
+        i===2 ? 'grupo que se suma' : 'grupo que se resta'}</td>
+        <td class="val">${fmt(total)}</td>`;
+      tb.appendChild(sub);
+    }
+  });
+
+  const det = sumDown - sumUp;
+  const linea = `det = (${fmt(sumDown)}) − (${fmt(sumUp)}) = ${fmt(det)}`;
+  document.getElementById('result').innerHTML =
+    `<div class="mono" style="font-size:13.5px;color:#4a5a66">${linea}</div>
+     <div class="big" style="margin-top:4px">determinante = ${fmt(det)}</div>`;
+}
+
+/* ------- controles ------- */
+document.getElementById('btnAll').onclick = ()=>{
+  clearInterval(timer); timer = null; step = -1; paint();
+};
+
+document.getElementById('btnStep').onclick = ()=>{
+  clearInterval(timer);
+  step = 0; paint();
+  timer = setInterval(()=>{
+    step++;
+    if(step > 5){ step = -1; clearInterval(timer); timer = null; }
+    paint();
+  }, 1100);
+};
+
+document.getElementById('btnExample').onclick = ()=>{
+  vals = EXAMPLE.slice(); step = -1; buildGrid(); paint();
+};
+
+document.getElementById('btnClear').onclick = ()=>{
+  vals = new Array(9).fill(0); step = -1; buildGrid(); paint();
+  document.querySelector('#grid input').focus();
+};
+
+buildGrid();
+paint();
+</script>
+</body>
+</html>
