@@ -18,8 +18,11 @@
 - **Sistemas de ecuaciones:** resolver por los **cinco métodos** (sustitución, igualación, reducción, determinantes y gráfico) y resolver problemas de planteo.
 - **Funciones:** concepto, dominio e imagen; función lineal (pendiente, ordenada al origen) y modelos lineales aplicados.
 - **Cuadráticas:** ecuación de segundo grado, resolvente, discriminante, parábola y vértice.
+- **Inecuaciones y valor absoluto:** resolver, expresar como intervalo y graficar. **Este tema salió en el parcial** (ver §6).
 
 > **Patrón que se repite en el TP:** casi todos los puntos piden dos cosas, el cálculo **y** el gráfico (Venn, recta numérica o plano cartesiano). Si falta el gráfico, el ejercicio queda incompleto.
+
+> **Aviso sobre las inecuaciones:** es el único tema del programa que **no está en los apuntes de la cátedra** que usé para armar este resumen. Lo agregué como **§6** con la matemática estándar y con el procedimiento que la profesora explicó al corregir el parcial. Si conseguís el archivo de inecuaciones del aula virtual, comparalo con esa sección.
 
 ---
 
@@ -665,9 +668,211 @@ Un conjunto queda **perfectamente definido** si se conocen con exactitud sus ele
 
 ---
 
-# 6. Sistemas de ecuaciones con dos incógnitas
+# 6. Inecuaciones y valor absoluto
 
-## 6.1 Antes de empezar: vocabulario
+> **Aviso:** este tema **no aparece en los apuntes que me pasaste** (lo verifiqué: cero menciones en los 10 archivos), pero **sí salió en el parcial** y la profesora lo da por sabido. Esta sección está armada con la matemática estándar y con el procedimiento que ella explicó al corregir el examen.
+
+## 6.1 Qué es una inecuación
+
+Una **inecuación** es una **desigualdad con incógnita**. En lugar de "=" tiene **<, >, ≤ o ≥**.
+
+| | Ecuación | Inecuación |
+|---|---|---|
+| Ejemplo | 2x − 7 = 3 | 2x − 7 < 3 |
+| La solución es… | **un valor** | **un conjunto de valores** |
+| Se expresa como… | x = 5 | **un intervalo** |
+
+- **La solución de una inecuación es un INTERVALO**, no un número.
+- Por eso las inecuaciones y los intervalos son el mismo tema: **resolver una inecuación = encontrar su intervalo**.
+- Y por eso se **grafican en la recta numérica**.
+
+## 6.2 Cómo se resuelve
+
+Se resuelve **igual que una ecuación**: se despeja la incógnita, se pasan los términos, se agrupan.
+
+**Hay UNA sola diferencia, y es la que hace perder puntos:**
+
+> ### ⚠️ Si multiplicás o dividís por un número NEGATIVO, el sentido de la desigualdad SE INVIERTE.
+
+| Operación | Qué pasa con el signo | Ejemplo |
+|---|---|---|
+| Sumar o restar | **no cambia** | x + 3 < 7 → x < 4 |
+| Multiplicar o dividir por **positivo** | **no cambia** | 2x < 8 → x < 4 |
+| Multiplicar o dividir por **negativo** | **SE INVIERTE** | −2x < 8 → **x > −4** |
+
+> **Truco para no olvidarlo:** el signo "se da vuelta" cuando le das vuelta el signo al número por el que dividís.
+
+### Ejemplo paso a paso
+
+**2x − 7 < 3**
+
+```
+2x − 7 < 3
+2x < 3 + 7          (paso el −7 sumando)
+2x < 10             (resuelvo)
+x < 10/2            (divido por 2, positivo: NO cambia el signo)
+x < 5
+
+Solución:  (−∞, 5)
+```
+
+### Ejemplo con signo negativo
+
+**−3x + 2 ≥ 11**
+
+```
+−3x ≥ 11 − 2
+−3x ≥ 9
+x ≤ 9/(−3)          (divido por −3: SE INVIERTE ≥ por ≤)
+x ≤ −3
+
+Solución:  (−∞, −3]
+```
+
+## 6.3 Qué tipo de intervalo da cada caso
+
+| Desigualdad | Intervalo | Tipo | Gráfico |
+|---|---|---|---|
+| x < a | (−∞, a) | abierto | rayo a la izquierda, punto hueco |
+| x ≤ a | (−∞, a] | semiabierto | rayo a la izquierda, punto lleno |
+| x > a | (a, ∞) | abierto | rayo a la derecha, punto hueco |
+| x ≥ a | [a, ∞) | semiabierto | rayo a la derecha, punto lleno |
+| a < x < b | (a, b) | abierto | segmento, dos puntos huecos |
+| a ≤ x ≤ b | [a, b] | **cerrado** | segmento, dos puntos llenos |
+| a < x ≤ b | (a, b] | semiabierto | hueco a la izquierda, lleno a la derecha |
+| a ≤ x < b | [a, b) | semiabierto | lleno a la izquierda, hueco a la derecha |
+
+### La regla que dio la profesora
+
+> **"Cuando es MENOR siempre me da un intervalo CERRADO en ambos lados, porque es un grupo de números, desde acá hasta acá. Cuando es MAYOR sí me tiende a infinito."**
+
+Traducido a la práctica:
+
+| Si la incógnita queda… | El resultado… | Ejemplo |
+|---|---|---|
+| **entre dos valores** (acotada) | es un intervalo **acotado**, los dos extremos finitos | −3 ≤ x ≤ 5 → [−3, 5] |
+| **hacia afuera** (mayor que) | va **al infinito** | x > 7 → (7, ∞) |
+
+> **El "menor" se queda adentro; el "mayor" se escapa para afuera.**
+
+## 6.4 Cómo se grafica (lo que ella remarcó)
+
+> **"Vos lo que tenés que ubicar en la línea es el RESULTADO de todo esto. Calculás todo y llevás el RESULTADO a la recta numérica."**
+
+**Procedimiento:**
+
+1. **Resolver** la inecuación (despejar).
+2. **Escribir el intervalo**.
+3. **Ubicar en la recta** sólo los números del resultado — **no** la expresión original.
+
+> Esto lo aclaró porque un alumno preguntó dónde ubicar el "2x − 7" en la recta. **No se ubica la expresión: se ubica el resultado.**
+
+**Convención de puntos:**
+
+- **Extremo incluido** (≤ o ≥) → **punto lleno** ●
+- **Extremo no incluido** (< o >) → **punto hueco** ○
+- **Hacia el infinito** → **flecha** en ese sentido
+
+## 6.5 Valor absoluto
+
+**|x| = la distancia de x al cero.**
+
+- Por ser una **distancia**, el valor absoluto **NUNCA es negativo**.
+- **|x| ≥ 0 para todo número real x.**
+- |5| = 5 y |−5| = 5, porque los dos están a 5 unidades del cero.
+
+> **Frase de la corrección:** *"El valor absoluto es la distancia a cero, de un lado y del otro."*
+
+> **Pregunta de teoría que tomaron:** "El valor absoluto de cualquier número real resulta siempre un valor mayor o igual a cero" → **VERDADERO**.
+
+## 6.6 Inecuaciones con valor absoluto
+
+> **Cómo lo explicó ella:** *"Cuando está representada entre módulos, entre valor absoluto, ¿cómo hago yo para sacar esos palitos? Si yo no sé qué signo tiene lo que tiene adentro, lo interpreto o lo trabajo de las DOS formas."*
+
+Hay **dos casos** y **se resuelven distinto**. Confundirlos es el error más común.
+
+### Caso A — MENOR QUE: |algo| < a
+
+El contenido queda **atrapado entre −a y a**. Resultado: **una sola desigualdad doble**.
+
+**|x| < a  →  −a < x < a**
+
+- Es una **intersección**: se cumplen las dos a la vez.
+- Da **un solo intervalo** (acotado).
+
+### Caso B — MAYOR QUE: |algo| > a
+
+El contenido se va **hacia los dos costados**. Resultado: **dos ramas unidas con ∪**.
+
+**|x| > a  →  x < −a  Ó  x > a**
+
+- Es una **unión**: se cumple una **o** la otra.
+- Da **dos intervalos** que se unen con ∪.
+
+> **Texto de la corrección del parcial:**
+> *"El que se representa con la UNIÓN: hago de un lado, dejo la parte del módulo tal cual y cambio el signo al resto — o sea, el mayor lo cambio por menor y el ocho por menos ocho —, UNIÓN la otra parte de la inecuación: dejo el módulo como está y dejo el resultado después del módulo también como está."*
+
+### Tabla resumen
+
+| Tipo | Se resuelve como | Resultado | Nombre |
+|---|---|---|---|
+| \|x\| < a | −a < x < a | **un** intervalo | intersección |
+| \|x\| ≤ a | −a ≤ x ≤ a | un intervalo cerrado | intersección |
+| \|x\| > a | x < −a **ó** x > a | **dos** intervalos con ∪ | unión |
+| \|x\| ≥ a | x ≤ −a **ó** x ≥ a | dos intervalos con ∪ | unión |
+
+> **Truco:** el **"menor"** es chico, se queda **adentro**. El **"mayor"** es grande, se escapa **para afuera** (a los dos lados).
+
+### Ejemplo del parcial resuelto: |3x + 1| > 8
+
+Es un **"mayor que"**, así que va **con unión** (Caso B).
+
+```
+Rama 1:  3x + 1 < −8
+         3x < −9
+         x < −3
+
+Rama 2:  3x + 1 > 8
+         3x > 7
+         x > 7/3
+
+Solución:  (−∞, −3) ∪ (7/3, ∞)
+```
+
+**Gráfico:** dos rayos que se escapan hacia los extremos, con **punto hueco** en −3 y en 7/3 (ninguno se incluye).
+
+### Ejemplo del Caso A: |2x − 1| ≤ 5
+
+Es **"menor o igual"**, así que va **entre los dos valores** (Caso A).
+
+```
+−5 ≤ 2x − 1 ≤ 5
+
+Resto 1 en los tres miembros:
+−4 ≤ 2x ≤ 6
+
+Divido por 2 en los tres miembros:
+−2 ≤ x ≤ 3
+
+Solución:  [−2, 3]
+```
+
+**Gráfico:** el segmento entre −2 y 3, con **puntos llenos** en los dos extremos.
+
+## 6.7 Errores frecuentes con inecuaciones
+
+- **Olvidar invertir el signo** al dividir por un negativo. Es el error nº 1.
+- **Dar un número como respuesta** en vez de un intervalo.
+- **Confundir los dos casos del valor absoluto:** el "menor" va entre los dos valores, el "mayor" va con unión.
+- **Poner corchete en el infinito:** ∞ y −∞ **siempre** van con paréntesis.
+- **Graficar la expresión** (el "2x − 7") en vez del **resultado**.
+- **No revisar si el intervalo es abierto o cerrado** según el **≤** o el **<**.
+
+---
+
+# 7. Sistemas de ecuaciones con dos incógnitas
+
+## 7.1 Antes de empezar: vocabulario
 
 | Término | Qué es | Ejemplo en 2x + 3y = 4 |
 |---|---|---|
@@ -682,7 +887,7 @@ Un conjunto queda **perfectamente definido** si se conocen con exactitud sus ele
   - si está **sumando o restando** → pasa con el **signo contrario**
   - si está **multiplicando** → pasa **dividiendo** (y al revés), **sin cambiar el signo**
 
-## 6.2 Método de sustitución
+## 7.2 Método de sustitución
 
 **Idea:** despejar **una** variable en **una** ecuación y **reemplazarla** en la otra.
 
@@ -713,7 +918,7 @@ Verificación: 3·2 + 3 = 9 → 9 = 9  (paso 5)
 
 **Solución: x = 2, y = 3**
 
-## 6.3 Método de igualación
+## 7.3 Método de igualación
 
 **Idea:** despejar **la MISMA** variable en **las dos** ecuaciones e **igualar** los resultados.
 
@@ -746,7 +951,7 @@ Verificación: 3(−1) + 5·2 = −3 + 10 = 7 ✓
 
 **Solución: x = −1, y = 2**
 
-## 6.4 Método de reducción (suma o resta)
+## 7.4 Método de reducción (suma o resta)
 
 **Idea:** **eliminar** una variable sumando o restando las ecuaciones. Para eso, si hace falta, se **multiplica** alguna por un número conveniente.
 
@@ -785,7 +990,7 @@ Reemplazo: 6·1 − 5y = −9  →  −5y = −15  →  y = 3
 
 > **Truco:** se multiplica **cada ecuación por el coeficiente de la variable que se quiere eliminar en la otra**.
 
-## 6.5 Método de determinantes
+## 7.5 Método de determinantes
 
 **Determinante de 2×2:**
 
@@ -837,7 +1042,7 @@ D_y= (2·1) − (7·3)     = 2 − 21   = −19  →  y = −19/−19 = 1
 
 > **Ventaja del método:** el determinante **no depende de las incógnitas**, así que si D = 0 el sistema **no tiene solución única** (las rectas son paralelas o coincidentes).
 
-## 6.6 Método gráfico
+## 7.6 Método gráfico
 
 **Idea:** cada ecuación es una **recta**. La solución es el **punto donde se cruzan**.
 
@@ -872,7 +1077,7 @@ Se grafican las dos rectas y se lee la intersección: (1, 7)
 | son **paralelas** | **no tiene solución** | rectas paralelas (nunca se tocan) |
 | son **la misma recta** | tiene **infinitas soluciones** | rectas superpuestas |
 
-## 6.7 ¿Qué método conviene elegir?
+## 7.7 ¿Qué método conviene elegir?
 
 | Situación | Conviene |
 |---|---|
@@ -885,7 +1090,7 @@ Se grafican las dos rectas y se lee la intersección: (1, 7)
 
 > **Todos los métodos dan la misma solución.** Si dos métodos dan distinto, hay un **error de cuentas**, no de método. Verificá siempre reemplazando en las **dos** ecuaciones.
 
-## 6.8 Problemas de planteo con sistemas
+## 7.8 Problemas de planteo con sistemas
 
 **Esquema general:**
 
@@ -922,9 +1127,9 @@ a + c = 300   (el total)
 
 ---
 
-# 7. Geometría en el plano y trigonometría
+# 8. Geometría en el plano y trigonometría
 
-## 7.1 Teorema de Pitágoras
+## 8.1 Teorema de Pitágoras
 
 - **Triángulo rectángulo:** tiene un **ángulo recto (90°)**. Los lados que forman ese ángulo se llaman **catetos**; el lado restante, **hipotenusa** (el más largo, opuesto al ángulo recto).
 - **Enunciado:** en todo triángulo rectángulo, **el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los catetos**.
@@ -938,7 +1143,7 @@ a + c = 300   (el total)
   - **a = √(h² − b²)** (conocés hipotenusa y un cateto)
 - **Sirve para:** calcular distancias, alturas, diagonales, y **el módulo de un vector** (misma fórmula).
 
-## 7.2 Ángulos
+## 8.2 Ángulos
 
 - **Ángulo:** porción del plano determinada por **dos semirrectas con origen común**.
 - **Lados del ángulo:** las semirrectas. **Vértice:** el punto común.
@@ -955,7 +1160,7 @@ a + c = 300   (el total)
 - **Un radian** es el ángulo que abarca un **arco de longitud igual al radio**.
 - **Convención de signos:** los ángulos son **positivos** si se miden en sentido **antihorario** (contrario a las agujas del reloj) y **negativos** en sentido **horario**.
 
-## 7.3 Razones trigonométricas
+## 8.3 Razones trigonométricas
 
 Dado un **triángulo rectángulo** y un ángulo α:
 
@@ -969,7 +1174,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 - **Otra forma de escribir la tangente:** **tan α = sin α / cos α**
 
-## 7.4 Circunferencia goniométrica
+## 8.4 Circunferencia goniométrica
 
 - **Circunferencia con centro en el origen y radio 1.**
 - Los ejes dividen el plano en **cuatro cuadrantes**, numerados en sentido **antihorario**.
@@ -980,7 +1185,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 - Y las razones se leen directo: **sin α = y**, **cos α = x**, **tan α = y/x**.
 
-## 7.5 Resolución de triángulos rectángulos
+## 8.5 Resolución de triángulos rectángulos
 
 **Cuatro casos según los datos:**
 
@@ -993,7 +1198,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 > **Dato fijo:** los ángulos agudos de un triángulo rectángulo **suman 90°**.
 
-## 7.6 Teorema del seno
+## 8.6 Teorema del seno
 
 - **Sirve para triángulos cualesquiera** (no necesariamente rectángulos).
 - **Enunciado:** los lados son **proporcionales a los senos de sus ángulos opuestos**.
@@ -1002,7 +1207,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 - **Cuándo se usa:** conocés **dos ángulos y un lado**, o **dos lados y el ángulo opuesto a uno de ellos**.
 
-## 7.7 Teorema del coseno
+## 8.7 Teorema del coseno
 
 - **Generaliza el teorema de Pitágoras** a triángulos que **no** son rectángulos.
 - **a² = b² + c² − 2bc · cos α**
@@ -1014,9 +1219,9 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 ---
 
-# 8. Ecuaciones y funciones
+# 9. Ecuaciones y funciones
 
-## 8.1 Ecuación lineal (una incógnita)
+## 9.1 Ecuación lineal (una incógnita)
 
 - **Ecuación:** **igualdad que se cumple para un valor** de la incógnita. Ejemplo: x − 1 = 7 → x = 8.
 - **Primer miembro:** lo de la izquierda. **Segundo miembro:** lo de la derecha.
@@ -1036,7 +1241,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 **Siempre verificar:** reemplazar el valor hallado y ver que la igualdad se cumpla.
 
-## 8.2 Función, dominio e imagen
+## 9.2 Función, dominio e imagen
 
 - **Función:** relación entre dos conjuntos que cumple que **a cada elemento del conjunto de partida se le asigna UN ÚNICO elemento del conjunto de llegada**.
 - **Analogía:** una **máquina** que transforma un elemento de entrada en uno de salida.
@@ -1064,7 +1269,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 2. Marcar los **puntos** en los ejes.
 3. **Unir** los puntos.
 
-## 8.3 Función lineal
+## 9.3 Función lineal
 
 **Forma:** **y = m x + b**  (o **f(x) = m x + b**)
 
@@ -1092,7 +1297,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 > La pendiente es **cuánto sube (o baja) y por cada unidad que avanza x**. Si es negativa, baja.
 
-## 8.4 Cómo hallar la ecuación de la recta
+## 9.4 Cómo hallar la ecuación de la recta
 
 | Datos que tenés | Fórmula |
 |---|---|
@@ -1110,7 +1315,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 > **Rectas con la misma pendiente son paralelas.** Rectas con pendiente opuesta e inversa son perpendiculares.
 
-## 8.5 Modelos lineales (problemas)
+## 9.5 Modelos lineales (problemas)
 
 **Idea:** muchas situaciones reales se modelan con y = m x + b, donde:
 
@@ -1142,9 +1347,9 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 ---
 
-# 9. Ecuación y función cuadrática
+# 10. Ecuación y función cuadrática
 
-## 9.1 Ecuación cuadrática
+## 10.1 Ecuación cuadrática
 
 - **Es de segundo grado** porque la incógnita está elevada al cuadrado.
 - **Forma general:** **a x² + b x + c = 0** (con **a ≠ 0**)
@@ -1169,7 +1374,7 @@ Dado un **triángulo rectángulo** y un ángulo α:
 
 > **Antes de resolver, mirá el discriminante:** te dice **cuántas** soluciones vas a encontrar.
 
-## 9.2 Función cuadrática
+## 10.2 Función cuadrática
 
 **Forma polinómica:** **f(x) = a x² + b x + c** (a ≠ 0)
 
@@ -1213,7 +1418,7 @@ x² − 6x + 11
 
 ---
 
-# 10. Errores frecuentes
+# 11. Errores frecuentes
 
 ## Conjuntos numéricos
 
@@ -1248,6 +1453,14 @@ x² − 6x + 11
 - **Olvidar multiplicar TODA la ecuación** en reducción (se multiplica **cada término**).
 - **Graficar mal por no ordenar las ecuaciones** antes de despejar.
 
+## Inecuaciones
+
+- **Olvidar invertir el signo** al dividir o multiplicar por un número negativo.
+- **Dar un número** como solución en vez de un **intervalo**.
+- **Confundir los casos de valor absoluto**: el "menor" va entre los dos valores; el "mayor" va con **unión**.
+- **Poner corchete en el infinito**: ∞ siempre va con **paréntesis**.
+- **Graficar la expresión** en vez del **resultado** de la inecuación.
+
 ## Funciones y cuadráticas
 
 - **Confundir b con la pendiente.** En **y = m x + b**, la **pendiente es m**.
@@ -1258,7 +1471,7 @@ x² − 6x + 11
 
 ---
 
-# 11. Chuleta de fórmulas
+# 12. Chuleta de fórmulas
 
 ## Conjuntos numéricos
 
@@ -1304,6 +1517,17 @@ x² − 6x + 11
 | Cardinal del producto cartesiano | n(A × B) = n(A) · n(B) |
 | Complemento de la unión | (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ (De Morgan) |
 | Complemento de la intersección | (A ∩ B)ᶜ = Aᶜ ∪ Bᶜ (De Morgan) |
+
+## Inecuaciones
+
+| Concepto | Fórmula / regla |
+|---|---|
+| Regla del signo | al multiplicar o dividir por **negativo**, el sentido **se invierte** |
+| Menor que (acotada) | a < x < b → intervalo acotado |
+| Mayor que | x > a → (a, ∞) ; x < a → (−∞, a) |
+| Valor absoluto: menor | \|x\| < a → **−a < x < a** (un intervalo) |
+| Valor absoluto: mayor | \|x\| > a → **x < −a ó x > a** (unión ∪) |
+| |x| siempre | **\|x\| ≥ 0** (es distancia a cero) |
 
 ## Intervalos
 
@@ -1362,11 +1586,11 @@ x² − 6x + 11
 
 ---
 
-# 12. Apéndice: qué sección mirar para cada punto del TP N.º 1
+# 13. Apéndice: qué sección mirar para cada punto del TP N.º 1
 
 > Cuando te trabás con un punto del TP, esta tabla te dice **dónde está la teoría** y **qué conviene tener a mano**.
 
-## 12.1 Punto 1 — Problema de conjuntos (feria de arte)
+## 13.1 Punto 1 — Problema de conjuntos (feria de arte)
 
 **Qué pide:** graficar la situación y responder cuántos en total, cuántos sólo pinturas, cuántos sólo esculturas.
 
@@ -1374,7 +1598,7 @@ x² − 6x + 11
 
 **Qué recordar:** dibujar los dos círculos, **poner primero los 20 de la intersección**, restar para obtener cada zona exclusiva (60 − 20 = 40 y 45 − 20 = 25) y **sumar las tres zonas** para el total (85).
 
-## 12.2 Punto 2 — Intervalos a conjunto por comprensión y gráfico
+## 13.2 Punto 2 — Intervalos a conjunto por comprensión y gráfico
 
 **Qué pide:** dado (3, 19), (−∞, 1] y [9, 15], graficarlos en la recta y escribirlos por comprensión.
 
@@ -1382,7 +1606,7 @@ x² − 6x + 11
 
 **Qué recordar:** **corchete = incluye** (≤, ≥), **paréntesis = no incluye** (<, >). El infinito **siempre con paréntesis**. La forma por comprensión es **{x / x ∈ R ; a < x < b}**.
 
-## 12.3 Punto 3 — Producto cartesiano y gráfico
+## 13.3 Punto 3 — Producto cartesiano y gráfico
 
 **Qué pide:** A = {8, 9, 12, 15} y B = {2, 5, 6, 10, 11}: hallar A × B y graficarlo.
 
@@ -1390,52 +1614,53 @@ x² − 6x + 11
 
 **Qué recordar:** son **4 × 5 = 20 parejas**. Se escriben **(x, y)** con x de A e y de B, y se grafican como **puntos** en el plano. **No es conmutativo**: B × A sería otro conjunto de parejas.
 
-## 12.4 Punto 4 — Entradas de concierto y teatro (sistema de ecuaciones)
+## 13.4 Punto 4 — Entradas de concierto y teatro (sistema de ecuaciones)
 
 **Qué pide:** Andrea pagó $268 por 4 de concierto y 8 de teatro; Luisa $243 por 9 de concierto y 3 de teatro. Hallar el precio de cada entrada.
 
-**Sección:** **§6.8** (problemas de planteo) y **§6.2–6.6** (los cinco métodos).
+**Sección:** **§7.8** (problemas de planteo) y **§7.2–7.6** (los cinco métodos).
 
 **Qué recordar:** **4c + 8t = 268** y **9c + 3t = 243**. Con esos coeficientes, **reducción** o **determinantes** son los más rápidos. Verificar con los dos datos originales.
 
-## 12.5 Punto 5 — Mezcla de arena y cemento
+## 13.5 Punto 5 — Mezcla de arena y cemento
 
 **Qué pide:** la arena es el **doble** del cemento y en total hay **300 kg**.
 
-**Sección:** **§6.8** y **§8.1**.
+**Sección:** **§7.8** y **§9.1**.
 
 **Qué recordar:** **a = 2c** y **a + c = 300**. Sustituyendo: 2c + c = 300 → 3c = 300 → **c = 100** y **a = 200**. Es el sistema **más simple** del TP: no hace falta ningún método complicado.
 
-## 12.6 Punto 6.1 y 6.5 — El mismo sistema por los cinco métodos
+## 13.6 Punto 6.1 y 6.5 — El mismo sistema por los cinco métodos
 
 **Qué pide:** resolver un sistema por **sustitución, igualación, reducción, determinante y gráfico**, y llegar al **mismo resultado** por los cinco caminos.
 
-**Sección:** **§6.2 a §6.6**.
+**Sección:** **§7.2 a §7.6**.
 
 **Qué recordar:** el **6.1** es {2x + 3y = −1 ; 3x + 4y = 0} y el **6.5** es {3x + 2y = 7 ; 4x − 3y = −2}. Hacé **primero uno solo de los métodos** y verificá; después los demás tienen que dar **exactamente lo mismo**. Si no coincide, el error está en las cuentas.
 
-## 12.7 Punto 6.2 — Sustitución con fracciones
+## 13.7 Punto 6.2 — Sustitución con fracciones
 
 **Qué pide:** **(x + y)/2 = x − 1** y **(x − y)/2 = y + 1**.
 
-**Sección:** **§6.2** y **§6.7**.
+**Sección:** **§7.2** y **§7.7**.
 
 **Qué recordar:** **primero sacar denominadores** (multiplicar todo por 2) y **después** despejar. Si no, las fracciones se arrastran y aparecen los errores de signo.
 
-## 12.8 Punto 6.4 — Reducción con fracciones
+## 13.8 Punto 6.4 — Reducción con fracciones
 
 **Qué pide:** **(x + 3y)/2 = 5** y **4 − (2x − y)/2 = 1**.
 
-**Sección:** **§6.4** y **§6.7**.
+**Sección:** **§7.4** y **§7.7**.
 
 **Qué recordar:** mismo consejo: **sacar denominadores primero**, dejar las dos ecuaciones ordenadas y **después** elegir qué variable eliminar.
 
-## 12.9 Lo que NO está en este TP
+## 13.9 Lo que NO está en este TP
 
-- **Trigonometría y Pitágoras** aparecen en el apunte (**§7**) pero **no tienen punto en el TP N.º 1**. Igual conviene saber Pitágoras: es la misma fórmula del **módulo de un vector**, que sí entra en el segundo parcial.
-- **Funciones lineales y cuadráticas** están en el apunte (**§8–§9**) y en su ejercitación, pero el TP N.º 1 llega hasta sistemas de ecuaciones.
+- **Trigonometría y Pitágoras** aparecen en el apunte (**§8**) pero **no tienen punto en el TP N.º 1**. Igual conviene saber Pitágoras: es la misma fórmula del **módulo de un vector**, que sí entra en el segundo parcial.
+- **Funciones lineales y cuadráticas** están en el apunte (**§9–§10**) y en su ejercitación, pero el TP N.º 1 llega hasta sistemas de ecuaciones.
+- **Inecuaciones** (**§6**): no están en el TP N.º 1 **ni en los apuntes de la cátedra**, pero **sí salieron en el parcial**. Es la sección que agregué a partir de la corrección del examen.
 
-## 12.10 Los tres patrones que se repiten en todo el TP
+## 13.10 Los tres patrones que se repiten en todo el TP
 
 1. **Casi todo pide dos cosas: el cálculo y el gráfico.** Punto 1 (Venn), punto 2 (recta numérica), punto 3 (plano cartesiano), punto 6.1 y 6.5 (rectas del sistema). Si falta el gráfico, **el ejercicio está incompleto**.
 
