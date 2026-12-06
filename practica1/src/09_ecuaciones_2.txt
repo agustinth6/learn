@@ -1,0 +1,239 @@
+
+
+===== PÁGINA 1 =====
+MÉTODO DE REDUCCIÓN POR SUMA O RESTA: 
+Para resolver debemos eliminar o reducir una 
+variable de las ecuaciones mediante una conveniente 
+suma o resta. 
+ 
+ 
+ 
+2X + Y = 4 
+3Y – X – 5 = 0 
+ 
+2X + Y = 4             
+-X + 3Y = 5               
+ 
+ 
+2X + Y = 4       3. (2X + Y = 4)   ⟶     6X + 3Y = 12                                                                      
+-X + 3Y = 5      
+                                    
+                                
+ 
+RESTA:                                                  REEMPLAZO: 
+6X + 3Y = 12                                              2.X + Y = 4 
+-1X + 3Y = 5             (6X – (-1X))                 2.1 + Y = 4 
+ 7X + 0Y = 7                                                 2 + Y = 4 
+       7.X    = 7                                                       Y = 4 - 2 
+     X = 7/7                                                          Y = 2 
+     X = 1                    VERIFICAMOS: 
+                                     2X + Y = 4 
+                                      2.1 + 2 = 4 
+Ordeno la ecuación. 
+Sumar o restar para 
+eliminar una variable. 
+Multiplicar por un 
+número si así lo 
+necesitamos. 
+Multiplicamos la primera 
+ecuación por el número 3 
+para hallar una resta 
+conveniente. 
+
+
+===== PÁGINA 2 =====
+                                        2 + 2 = 4 
+ 
+ 
+ 
+5X – 3Y = 11                     
+4X + Y = 2                           
+ 
+ 
+ 
+ 
+ 
+4X + Y = 2           3. (4X + Y = 2) ⟶ 12X + 3Y = 6 
+12X + 3Y = 6 
+ 
+ Sumo                                                  
+5X – 3Y = 11                                Reemplazamos:                Verificamos: 
+12X + 3Y = 6                                5X – 3Y = 11                          4X + Y = 2                                    
+17X + 0 = 17                              5.1 – 3Y = 11                      4.1 + (-2) = 2 
+       X      = 17                               5 – 3Y = 11                           4 – 2 = 2 
+                  17                                  -3.Y = 11 – 5                          2 = 2   
+        X = 1                                              Y = 6 
+                                                                    -3 
+                                                               Y = -2 
+              
+ 
+ 
+ 
+ 
+En esta ecuación podríamos encontrar 
+conveniente “reducir” la Y, para ello 
+multiplicamos por el número 3 la segunda 
+ecuación, luego sumamos. 
+
+
+===== PÁGINA 3 =====
+ 
+ 
+ 
+ 
+6X – 5Y = -9                                   
+4X + 3Y = 13                       
+          
+                                                        
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6X – 5Y = - 9        (3) (6X – 5Y = -9)    ⟶ 18X – 15Y = -27   
+4X + 3Y = 13       (5) (4X + 3Y = 13)   ⟶   20X + 15Y = 65   
+   
+                                                                                                                  
+SUMAMOS 
+ 18X - 15Y = -27                           Reemplazamos:                    Verificamos: 
+ 20X + 15Y = 65                             6X – 5Y = -9                            4X + 3Y = 13        
+ +38.X           = 38                              6.1 – 5Y = -9                          4.1 + 3.3 = 13 
+               X = 38                                 6 – 5Y = -9                               4 + 9     = 13 
+                    +38                                   - 5.Y = -9 – 6                             13    = 13 
+                 X = 1                                        Y = -15 
+                                                                        (-5) 
+                                                                   Y = 3 
+            
+Elijo eliminar la Y porque es la variable que tiene 
+signo negativo y positivo. Entonces en la primera 
+ecuación multiplico todo por el valor de la Y de la 
+segunda ecuación (ósea 3). 
+En la segunda ecuación multiplico todo por el valor 
+de Y de la primera ecuación (ósea 5) 
+
+
+===== PÁGINA 4 =====
+ 
+ 
+ 
+ 
+MÉTODO DE DETERMINANTES: 
+ 
+DADO 4 VALORES PERTENECIENTES A REALES, EL DETERMINANTE DE LOS MISMOS SE 
+OBTIENE: 
+   a         b    
+                          = (a . d)  - (b . c) 
+    c       d 
+ 
+3Y + 2X = 4                                      Siempre se debe “acomodar” las 
+-X + Y – 3 = 0                                 ecuaciones para realizar las determinantes. 
+ 2X + 3Y = 4                                 Con los coeficientes que acompañan a las 
+-X + Y    = 3                                   variables se crearán 3 determinantes. 
+ 
+ 
+2X + 3Y = 4 
+-X + Y    = 3 
+ 
+1) 
+Determinante del sistema: coloco el coeficiente (ósea el número) 
+que acompaña a cada variable (coeficiente de X, coeficiente de 
+Y) 
+                                      = (a . d)  - (b . c) 
+ 2       3                      (2.1)– (3. (-1)) Multiplicas cruzado. 
+-1      1                           2 – (-3) = 2 + 3 = 5 es el determinante del sistema 
+ 
+Variable: letra (X,Y) 
+Coeficiente: número que acompaña a la 
+variable 
+Término independiente: es el número que 
+no tiene letra (que está solo) 
+
+
+===== PÁGINA 5 =====
+ 
+ 
+2) 
+Determinante de X: reemplazar el valor que acompaña a la X por 
+el valor del término independiente (es número que no tiene 
+variable), manteniendo los valores de los coeficientes de Y. 
+ 
+ 
+2X + 3Y = 4 
+-X +1Y    = 3                   = (a . d)  - (b . c) 
+ 
+4      3                (4.1) – (3.3) Multiplico cruzado. 
+3      1                      4 – (9) = -5 es el determinante de X 
+ 
+ 
+ 
+ 
+3) 
+Determinante de Y: reemplazo el valor de la variable Y por el 
+término independiente, manteniendo los valores de los 
+coeficientes de X. 
+ 
+2X + 3Y = 4 
+-X + Y    = 3 
+                                                          = (a . d)  - (b . c) 
+                 2       4          (2.3) – (4.(-1)) Multiplico cruzado. 
+                -1       3               6 – (-4)  
+                                               6 + 4 = 10 es el determinante de Y 
+ 
+Una vez hallado los determinantes comenzamos a encontrar los valores de 
+las incógnitas (de las variables) de cada ecuación. Para ello realizaremos 
+dos divisiones. 
+Para hallar el valor de X dividimos el determinante de X por el 
+determinante del sistema. 
+
+
+===== PÁGINA 6 =====
+Para hallar el valor de Y dividimos el determinante de Y por el 
+determinante del sistema. 
+ 
+ 
+ 
+Determinante sistema = 5                     
+Determinante de X = -5                      Verificamos: 
+Determinante de Y = 10                               2X + 3Y = 4 
+                                                                  2. (-1) + 3.2 = 4 
+X = (-5)/5              Y = 10/5                             -2 + 6   = 4 
+X = -1                     Y = 2                                         4    = 4 
+ 
+ 
+ 
+ 
+Practicamos por el método de Determinante: 
+2X + 3Y = 7 
+3X – 5Y = 1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 7 =====
+ 
+ 
+ 
+Resolución: 
+ 
+2X + 3Y = 7 
+3X -5 Y    = 1 
+                                                          = (a . d)  - (b . c) 
+                 2       3         (2.(-5)) – (3.3) Multiplico cruzado. 
+                3       -5               -10 – 9  = -19 es el determinante del sistema 
+                                                
+              7      3             (7 . (-5)) – (3.1) 
+                1      -5             -35 – 3 = -38 es el determinante de X 
+ 
+              2       7            (2.1) – (7.3) 
+                3       1              2 – 21 = -19 es el determinante de Y 
+ 
+                X = -38/(-19) = 2 
+               Y = -19/(-19) = 1 
