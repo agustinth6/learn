@@ -1,0 +1,110 @@
+CLASE DEL 18/09/2026 — REPASO ANTES DEL PRIMER PARCIAL
+Determinantes · Método de reducción
+Duración: 27:58
+=====================================================================
+
+--- LO QUE DICE SOBRE EL EXAMEN ---
+
+[Ecuaciones que dan 0 en el método gráfico]
+"Eso es una maldad. Lo voy a confesar... cuando el gráfico te da cero, lo que
+tenés que ir dándole son valores y ahí vas a encontrar... un ejercicio así en
+examen no viene, por supuesto. Porque es difícil de resolver."
+"En una ecuación lo que se va a intentar es ir dándole valores a la variable...
+les damos valores a las variables para ir encontrando la curva correspondiente."
+"Si vos lo comparás con otro método, vas a ver que llegaste correctamente. Lo
+que pasa es que tuviste que hacer un paso más: crear esos valores que no están
+explícitos porque el resultado da cero."
+
+[Repaso: conjuntos]
+"¿Qué es lo primero que hacemos cuando nos enfrentamos a un ejercicio? Leer el
+título, y el título nos orienta qué tenemos que hacer."
+"El título aparece en una letra en negrita, destacando al resto."
+
+[CLAVE — Diagrama de Venn]
+"Lo primero que tengo que pensar cuando el ejercicio dice 'situación
+problemática resuelta con conjuntos' es que voy a tener que graficar el
+diagrama de Venn. Esos dos círculos que pueden estar interceptados o no.
+Pero lo voy a tener que graficar DEMOSTRANDO QUÉ ELEMENTOS TIENE ADENTRO."
+"No es que hago el dibujito y lo pinto, sino que adentro del diagrama de Venn
+explicito los valores numéricos."
+
+[Ejemplo de la tienda de música]
+120 clientes prefieren rock, 90 prefieren pop, 40 prefieren ambos.
+"Tiene intersección. No es mucho más complejo que esto."
+"Si me pregunta cuántos clientes visitaron la tienda y no aparece la palabra
+'total', yo sé que tengo que responder el total."
+
+[CLAVE — qué operación usar según la pregunta]
+"¿Cuántos prefieren rock pero no pop?" → DIFERENCIA DE CONJUNTOS.
+"¿Cuántos prefieren pop y no rock?" → DIFERENCIA DE CONJUNTOS.
+"¿Por qué? Porque algo tengo que restar. La pregunta me dice: 'los que
+prefieren esto sí, pero aquello no'."
+"¿Cuántos prefieren UN SOLO tipo de música?" → pregunta AMBIGUA: se puede
+responder con DIFERENCIA DE CONJUNTOS o con DIFERENCIA SIMÉTRICA, y las dos
+respuestas son válidas aunque den números distintos.
+
+[CLAVE — conjuntos y ecuaciones: siempre DOS]
+"¿Con cuántos conjuntos vamos a trabajar en este examen? Con dos. Siempre,
+aunque nos tiente que parecería que hay más información, trabajamos con dos.
+A uno lo llamamos A y al otro B."
+"¿Con cuántas variables sé trabajar en ecuaciones? Dos. Con x y con y."
+
+[CLAVE — plantear: cómo elegir las variables]
+"Si me dice 'plantear' es porque la ecuación no la tengo planteada, la tengo
+dentro de toda esa mezcolanza de palabras que aparecen."
+"Yo tengo que encontrar la variable en cuanto a lo que me pide que determine.
+MI PREGUNTA ME ACOMODA LA RESPUESTA."
+"Si me pide cuántos productos de cada tipo, lo que voy a tener que responder
+son los tipos de productos... entonces mis incógnitas son A y B."
+
+[CLAVE — el "total" va del otro lado del igual]
+"Si yo les digo un total, ¿a dónde lo ubico en una ecuación? Del otro lado del
+igual... todo lo que esté del otro lado del total será el = a algo."
+
+[CLAVE — no mezclar las magnitudes: "la lechuga por un lado, el tomate por otro"]
+"Acá se me arma una ensalada, pero la ensalada vamos a separarla y en el examen
+vamos a hacer lo mismo."
+"Si ustedes me escuchan decir: no mezclen la lechuga con el tomate, no los
+mezclen."
+[Tentación incorrecta: ver "producto A requiere 2 horas máquina y 3 de mano de
+obra" y escribir 2x + 3y. Hay que juntar por un lado TODAS las horas máquina y
+por otro TODAS las horas de mano de obra.]
+
+[Ejercicio de la fábrica — resuelto en clase]
+Producto A: 2 hs máquina, 3 hs mano de obra.
+Producto B: 4 hs máquina, 2 hs mano de obra.
+Total disponible: 100 hs máquina, 90 hs mano de obra.
+Variables: x = cantidad de producto A, y = cantidad de producto B.
+Sistema:  2x + 4y = 100   (horas máquina)
+          3x + 2y = 90    (horas mano de obra)
+
+[IMPORTANTE — de dónde salen los ejercicios]
+"Ejercicios así son de exámenes. Los dos primeros son para practicar, son para
+armar las ecuaciones de una manera cómoda. ESTE ES UN EJERCICIO DE EXAMEN, que
+de hecho lo saqué de alguno de los parciales."
+"De los primeros dos va a tomar también, de los del tipo ejercicios A y B.
+Seguramente va a ser más C. Va a ser un ejercicio más C." [se refiere al
+ejercicio de la fábrica, el más complejo]
+
+[Ejercicio del teatro — resuelto en clase]
+Teatro: 200 entradas entre adultos y niños. Adulto $12, niño $8.
+Recaudación total $2080.
+Variables: x = cantidad de entradas de adulto, y = cantidad de entradas de niño
+(la variable es el TIPO DE ENTRADA, no el precio; el precio es el coeficiente).
+Sistema:  x + y = 200
+         12x + 8y = 2080
+
+[Ejercicio de la librería — resuelto en clase]
+Cuaderno pequeño $3, grande $5. Vendió 30 cuadernos, recaudó $120.
+Variables: x = cuadernos pequeños, y = cuadernos grandes.
+Sistema:  x + y = 30
+          3x + 5y = 120
+
+[DÓNDE ESTÁ LA DIFICULTAD REAL DEL EXAMEN]
+"La situación problemática, donde la ecuación NO está planteada, o las
+operaciones con conjuntos, donde el diagrama de Venn NO está planteado y lo
+tienen que hacer ustedes, ahí es donde puede llegar a confundir algo."
+"Si no le sale el ejercicio B, que es el que está completo por el método de
+sustitución, vayan a los apuntes y fíjense cómo se hace: por ahí algo no
+hicieron bien, se fijan en el pasaje de término, en el menos, en algo que haya
+sucedido en el medio."

@@ -1,0 +1,65 @@
+CLASE DEL 4/09/2026
+Repaso de conjunto parte, cardinalidad y producto cartesiano
+=====================================================================
+
+--- CÓMO SE DEFINE EL CONJUNTO PARTE ---
+"¿Qué es el conjunto parte? Un conjunto que incluye todos los subconjuntos
+posibles de un conjunto."
+"En el conjunto parte o conjunto potencia, como lo quieran llamar, hablamos
+de TODAS LAS COMBINACIONES POSIBLES."
+
+[Analogía que usó la profesora]
+"¿Qué parte de la estadística nos podría acercar a la definición?"
+→ "La probabilidad."
+"Entonces, en el conjunto parte hablamos de probabilidades."
+
+--- LAS DOS COMBINACIONES QUE NUNCA FALTAN ---
+Hay combinaciones que NO van a faltar cuando empecemos a desarrollar el
+conjunto parte:
+  → el CONJUNTO VACÍO
+  → el CONJUNTO ENTERO
+"El vacío y el todo. Ahí está el vacío y el lleno."
+
+[Ejemplo de las vocales]
+"Si tengo el conjunto de las vocales, tengo el vacío, el lleno y empiezo a
+tener diferentes elementos: la a por un lado, la e por el otro, la i, la o y
+la u, y después combinaciones entre sí: la a con la e, la a con la i, la a con
+la o, y así sucesivamente hasta llegar a formar todas las combinaciones
+posibles."
+
+--- LA FÓRMULA ---
+|P(A)| = 2ⁿ     donde n = cardinalidad del conjunto A
+
+"¿Quién es n? N es la cardinalidad. ¿Qué era la cardinalidad? El número de
+elementos de ese conjunto."
+"La base SIEMPRE es dos, y va a estar elevado a la cantidad de elementos que
+tenga el conjunto."
+"Sea el conjunto que sea, tenga dos elementos o tenga 4 millones de elementos,
+es 2 elevado a la n."
+
+*** ADVERTENCIA: NO ES n² NI 2·n ***
+"No es la base dos elevado a la cardinalidad... 2 elevado a la n SIEMPRE."
+[En el parcial muchos pusieron n². Es el error que más corrigió.]
+
+--- ESTO PUEDE VENIR EN TEORÍA O EN PRÁCTICA ---
+"Esta pregunta podría venir en teoría como podría venir en práctica. Si yo lo
+pregunto en teoría podría decir: '¿qué expresa la cardinalidad de un
+conjunto?' Ustedes tendrán que decir que es la CANTIDAD DE ELEMENTOS que tiene
+el conjunto. O '¿cómo se arma un subconjunto de un conjunto dado?' Y bueno,
+tendrán que responder todo lo que fuimos armando."
+"O daré una pregunta con opciones y tendrán que elegir la opción correcta."
+
+[Hablando de la clase]
+"Por eso, como matemática tiene teoría, esto que estamos haciendo todos
+juntos acá es estudiar teoría."
+
+--- PRODUCTO CARTESIANO ---
+"Tengo que formar PARES ORDENADOS."
+"¿Por qué pares ordenados? Porque era una multiplicación entre los elementos
+de dos conjuntos, un elemento por el elemento del otro."
+
+*** NO ES CONMUTATIVO: EL ORDEN IMPORTA ***
+"NO era conmutativo, así que SÍ IMPORTABA EL ORDEN en que pusiéramos los
+conjuntos."
+[Dato que la profesora destacó como "muy importante".
+ En el parcial: muchísimos invirtieron el orden de X × Y vs Y × X.]
