@@ -670,7 +670,17 @@ Un conjunto queda **perfectamente definido** si se conocen con exactitud sus ele
 
 # 6. Inecuaciones y valor absoluto
 
-> **Aviso:** este tema **no aparece en los apuntes que me pasaste** (lo verifiqué: cero menciones en los 10 archivos), pero **sí salió en el parcial** y la profesora lo da por sabido. Esta sección está armada con la matemática estándar y con el procedimiento que ella explicó al corregir el examen.
+> **Fuente:** este tema está en los dos archivos de la cátedra, **«INECUACIONES Teoría»** (6 pp) y **«Inecuaciones»** (2 pp, con los dos ejemplos resueltos). Ojo: **el apunte de INECUACIONES Teoría tiene dos erratas de tipeo** en la tabla de intervalos —las marco más abajo en el §6.3— así que conviene estudiar de acá y usar el PDF sólo para repasar. Esta sección completa lo que dicen esos archivos con el procedimiento que la profesora explicó al corregir el parcial.
+
+## 6.0 Qué entra de este tema (según la cátedra)
+
+El archivo de teoría organiza el tema en cinco bloques. Sirve para saber **hasta dónde** puede llegar una pregunta:
+
+1. **Introducción:** definición, tipos de inecuación (lineales, con valor absoluto) y representación gráfica en la recta.
+2. **Resolución:** métodos para las lineales, resolución **con valor absoluto** y resolución de **sistemas de inecuaciones**.
+3. **Propiedades:** suma, resta, multiplicación y división; transposición; multiplicar o dividir por una constante.
+4. **Intervalos y notación:** definición, representación en la recta y notación (abierto, cerrado, semiabierto).
+5. **Bibliografía y recursos.**
 
 ## 6.1 Qué es una inecuación
 
@@ -729,6 +739,20 @@ x ≤ −3
 Solución:  (−∞, −3]
 ```
 
+## 6.2.1 Las propiedades, como las enuncia la cátedra
+
+El archivo de teoría las lista así. Son las que justifican **por qué** se puede pasar un término de un lado al otro:
+
+| Propiedad | Enunciado | Para qué la usás |
+|---|---|---|
+| **Adición y sustracción** | Si a > b, entonces a + c > b + c | Pasar un término que suma al otro lado restando, **sin cambiar** el sentido |
+| **Multiplicación y división** | Si a > b y c > **0**, entonces ac > bc · si c < **0**, entonces ac **<** bc | Acá está la **inversión del signo**: al multiplicar por negativo, el sentido se da vuelta |
+| **Transitividad** | Si a > b y b > c, entonces a > c | Encadenar desigualdades (x > 5 y 5 > 2 → x > 2) |
+| **Simetría** | Si a > b, entonces −a < −b | Cambiarle el signo a los dos lados **invierte** el sentido |
+| **Reflexividad** | Todo número es igual a sí mismo | Propiedad de la igualdad, no de la desigualdad |
+
+> **La propiedad de multiplicación es la importante.** Fijate que dice **«si c < 0, entonces ac < bc»**: cuando la constante es negativa, el sentido se da vuelta. Ahí está el origen de toda la regla del signo. No es una regla suelta para memorizar: es esta propiedad.
+
 ## 6.3 Qué tipo de intervalo da cada caso
 
 | Desigualdad | Intervalo | Tipo | Gráfico |
@@ -754,6 +778,68 @@ Traducido a la práctica:
 | **hacia afuera** (mayor que) | va **al infinito** | x > 7 → (7, ∞) |
 
 > **El "menor" se queda adentro; el "mayor" se escapa para afuera.**
+
+## 6.3.1 Los dos ejemplos resueltos del archivo «Inecuaciones»
+
+Son los que están en el PDF de 2 páginas. Conviene tenerlos vistos porque **son el formato exacto** en que se resuelve en el parcial.
+
+### Ejemplo 1 — sin cambio de signo
+
+```
+7x + 5 < 2x − 10
+7x − 2x < −10 − 5
+5x < −15
+x < −15/5
+x < −3
+```
+
+**Respuesta en la recta:** rayo hacia la izquierda desde el −3, con **punto hueco** (porque es `<`).
+
+**Intervalo: (−∞, −3)**
+
+### Ejemplo 2 — con cambio de signo (el importante)
+
+```
+3x ≥ 5x + 8
+3x − 5x ≥ 8
+−2x ≥ 8        ← acá aparece el coeficiente negativo
+2x ≤ −8        ← al multiplicar por (−1), SE INVIERTE
+x ≤ −8/2
+x ≤ −4
+```
+
+**Intervalo: (−∞, −4]**
+
+> **Cómo lo explica el archivo:** *«un coeficiente que esté multiplicando a una variable de signo negativo… primero se le debe cambiar el signo a ese coeficiente, entonces vamos a multiplicar en ambos lados de la desigualdad por (−1)».*
+>
+> O sea: cuando te queda **−2x ≥ 8**, multiplicás los dos lados por (−1). El −2x se vuelve 2x, el 8 se vuelve −8, **y el ≥ se vuelve ≤**. Ese es el paso que hay que hacer sí o sí.
+
+## 6.3.2 ⚠️ Dos erratas en el PDF de teoría
+
+El archivo «INECUACIONES Teoría» tiene **dos errores de tipeo** en su tabla de intervalos (páginas 5 y 6). Están identificados acá para que no estudies la errata:
+
+**Errata 1 — el intervalo abierto.**
+
+| En el PDF dice | Debe decir |
+|---|---|
+| (a, b) = { x / a < x **≤** b } | (a, b) = { x / a < x **<** b } |
+
+El intervalo **abierto** no incluye **ningún** extremo. Si el PDF te dice que incluye b, está mal: es una errata de tipeo.
+
+**Errata 2 — el intervalo infinito negativo.**
+
+| En el PDF dice | Debe decir |
+|---|---|
+| (−∞, b] = { x / x **≥** b } | (−∞, b] = { x / x **≤** b } |
+
+Si el intervalo va **hacia el −∞**, los números son **menores** que b, no mayores. Con el «≥» quedaría el rayo apuntando al lado contrario.
+
+**Errata 3 — los dos semiabiertos.** El PDF escribe «(a, b] = { x / a < x ≤ b }» en las dos variantes. La correcta es:
+
+- **Semiabierto a izquierda** (abierto en a, cerrado en b): **(a, b] = { x / a < x ≤ b }**
+- **Semiabierto a derecha** (cerrado en a, abierto en b): **[a, b) = { x / a ≤ x < b }**
+
+> El resto de la tabla está bien. Y ojo: **el gráfico que acompaña cada fila sí es correcto** — el error está sólo en la fórmula escrita al costado.
 
 ## 6.4 Cómo se grafica (lo que ella remarcó)
 
@@ -859,6 +945,41 @@ Solución:  [−2, 3]
 
 **Gráfico:** el segmento entre −2 y 3, con **puntos llenos** en los dos extremos.
 
+## 6.6.1 Sistemas de inecuaciones
+
+El archivo de teoría los incluye en el programa («resolución de sistemas de inecuaciones»), así que pueden aparecer. Es un tema **distinto** del sistema de ecuaciones: acá no buscás un punto, buscás **la zona donde se cumplen todas las condiciones a la vez**.
+
+**La regla:** se resuelve **cada inecuación por separado**, se escribe el intervalo de cada una, y después se busca **la intersección** de todos los intervalos — lo que cumple **todas** a la vez.
+
+### Ejemplo
+
+```
+2x − 1 > 3        (1)
+x + 2 ≤ 9         (2)
+```
+
+**De (1):** 2x > 4 → **x > 2** → (2, ∞)
+
+**De (2):** x ≤ 7 → (−∞, 7]
+
+**Intersección:** los números que son **mayores que 2 y además menores o iguales que 7**:
+
+```
+(2, ∞) ∩ (−∞, 7] = (2, 7]
+```
+
+**Solución: (2, 7]**
+
+> **Cómo se ve en la recta:** dibujás los dos intervalos, uno arriba del otro, y mirás **dónde se superponen**. Ese pedazo es la solución. Si no se superponen, el sistema **no tiene solución** (∅).
+
+**Tres finales posibles:**
+
+| Situación | Resultado |
+|---|---|
+| Los intervalos **se superponen** | un intervalo (la intersección) |
+| Se superponen **en un solo punto** | un conjunto con un elemento, ej. {5} |
+| **No se superponen** | **∅** (sin solución) |
+
 ## 6.7 Errores frecuentes con inecuaciones
 
 - **Olvidar invertir el signo** al dividir por un negativo. Es el error nº 1.
@@ -867,6 +988,8 @@ Solución:  [−2, 3]
 - **Poner corchete en el infinito:** ∞ y −∞ **siempre** van con paréntesis.
 - **Graficar la expresión** (el "2x − 7") en vez del **resultado**.
 - **No revisar si el intervalo es abierto o cerrado** según el **≤** o el **<**.
+- **En sistemas de inecuaciones, unir en vez de intersectar.** Un sistema pide lo que cumple **todas** las condiciones: se **intersecta**, no se une.
+- **Multiplicar por (−1) y olvidarse de invertir el sentido**, que es el caso del ejemplo 2 del archivo (3x ≥ 5x + 8).
 
 ---
 

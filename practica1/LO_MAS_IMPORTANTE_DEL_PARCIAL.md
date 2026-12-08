@@ -41,15 +41,18 @@ Estas **salieron en el parcial**, textuales. Son el mejor predictor de lo que pu
 
 ---
 
-# 3. EL TEMA QUE FALTA EN TU MATERIAL: inecuaciones y valor absoluto
+# 3. INECUACIONES Y VALOR ABSOLUTO — el tema que más se pierde
 
-## ⚠️ Aviso importante
+## ✅ Ya está el material de la cátedra
 
-Revisé **los 10 archivos que me pasaste** y busqué "inecuación" y "valor absoluto" en todos: **cero menciones**. Sin embargo, **las inecuaciones SALIERON en el parcial** (un tema tuvo "menor", el otro "mayor", y hubo una con valor absoluto).
+Al principio parecía que este tema no estaba en los apuntes: revisé los 10 archivos y había **cero menciones**. Pero después aparecieron los dos archivos de la cátedra y quedó **completo**:
 
-La profesora incluso dice *"lo vimos en inecuaciones"*, así que se dio en una clase que **no está en la playlist** (probablemente una clase asincrónica o anterior al 21/08).
+- **«INECUACIONES Teoría»** (6 pp): definición, tipos, propiedades, representación gráfica y la tabla de intervalos.
+- **«Inecuaciones»** (2 pp): dos ejercicios resueltos paso a paso, uno de ellos con cambio de signo.
 
-**Esto lo armé yo**, con la matemática estándar y el procedimiento que ella describió en la corrección. Marcado como material agregado.
+**Las inecuaciones SALIERON en el parcial**: un tema tuvo "menor", el otro "mayor", y hubo una con **valor absoluto**. La profesora incluso dice *"lo vimos en inecuaciones"*.
+
+> ⚠️ **Ojo con el PDF de teoría:** su tabla de intervalos tiene **dos erratas de tipeo** (dice que el intervalo abierto incluye un extremo, y que (−∞, b] son los mayores que b). Están identificadas y corregidas en el **§6.3.2 del resumen**. Estudiá de ahí y usá el PDF sólo para repasar.
 
 ## 3.1 Qué es una inecuación
 
@@ -414,7 +417,7 @@ Antes de entrar, tenés que poder hacer esto **sin dudar**:
 1. **Inecuaciones** (lineales y con valor absoluto) → sección 3 de este documento.
 2. **Valor absoluto** como tema propio (en el apunte solo aparece como "módulo de un vector").
 
-**Recomendación:** pedile a la profesora o a un compañero el **archivo de inecuaciones** que ella menciona como *"el archivo que está compartido en el aula virtual"*. Ese archivo tiene la definición formal y es el que ella usa para tomar.
+**Ya no queda nada por conseguir de este tema.** Con los dos archivos de la cátedra más el §6 del resumen (que además corrige las erratas del PDF y agrega los **sistemas de inecuaciones**, que también están en el programa) el bloque está cubierto.
 
 ---
 
