@@ -1,0 +1,81 @@
+
+
+===== PÁGINA 1 =====
+TRABAJO PRACTICO ELEMENTOS DE ANALISIS MATEMATICO: 
+ 
+1) Resuelva la siguiente situación problemática con conjuntos:  
+En una feria de arte, se realizó una encuesta entre los visitantes para determinar 
+qué tipos de arte prefieren. Los resultados de la encuesta fueron los siguientes: 60 
+personas prefieren pinturas; 45 personas prefieren esculturas; 20 personas 
+prefieren tanto pinturas como esculturas.  
+Grafique la situación planteada. 
+a) ¿Cuántas personas visitaron la feria de arte en total? 
+b) ¿Cuántas personas prefieren pinturas, pero no esculturas? 
+c) ¿Cuántas personas prefieren esculturas, pero no pinturas? 
+ 
+ 
+2) Dados los siguientes intervalos, graficar en una recta y escribirlos en forma 
+de conjunto (por comprensión): 
+a) = ( 3, 19) 
+b) = (- ∞, 1] 
+c) =[9, 15] 
+ 
+3) Hallar y graficar el siguiente producto cartesiano: AxB 
+ 
+A = {8, 9, 12, 15} 
+B = {2, 5, 6, 10, 11] 
+ 
+4) Resuelva la siguiente situación problemática con ecuaciones utilizando el 
+método que usted decida: 
+Andrea pagó $ 268 por 4 entradas para un concierto y 8 para el teatro, 
+Luisa pagó $243 por 9 entradas para el concierto y 3 para el teatro. 
+¿Cuánto cuesta la entrada a cada espectáculo? Resuelva por el método de 
+ecuación que usted elija. 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PÁGINA 2 =====
+5) Resuelva esta situación problemática a través del método de ecuación que 
+usted elija.   
+En una obra de construcción, se necesita preparar una mezcla que 
+contenga arena y cemento. La mezcla requiere que la cantidad de arena 
+sea el doble de la cantidad de cemento. Además, el proveedor ha 
+entregado un total de 300 kg de arena y cemento combinados. 
+El encargado de la obra necesita saber cuántos kilogramos de arena y 
+cemento se deben utilizar para cumplir con las especificaciones de la 
+mezcla. 
+ 
+      
+ 
+ 
+ 
+ 
+ 
+6) ECUCIONES 
+1 Resuelve por sustitución, igualación, reducción, determinante y 
+gráfico: 
+ 
+ 
+ 
+2 Resuelve por el método de sustitución:
+ 
+4 Resueve por el método de reducción: 
+ 
+5 Resuelve por sustitución, igualación, reducción, determinante y 
+gráfico: 
+
+
+===== PÁGINA 3 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,70 @@
+
+
+===== PÁGINA 1 =====
+Teoría intuitiva de conjuntos
+La idea de agrupar objetos de la misma naturaleza para 
+clasificarlos en
+“colecciones” o “conjuntos” es parte de la vida diaria de los 
+seres humanos. 
+Por ejemplo, el conjunto de libros de una biblioteca, el 
+conjunto de árboles en un terreno, el conjunto de zapatos en 
+un negocio de venta al público, el conjunto de utensilios en 
+una cocina, etcétera. 
+En todos estos ejemplos, se utiliza la palabra conjunto como 
+una colección de objetos.
+El concepto de Conjunto, entonces, está referido a reunir o 
+agrupar personas, animales, plantas o cosas, para estudiar o 
+analizar las relaciones que se pueden dar con dichos grupos.
+
+
+===== PÁGINA 2 =====
+Diagrama de Venn y entre 
+llaves.
+Es habitual representar los conjuntos en forma gráfica mediante los Diagramas de 
+Venn .
+En estos diagramas el conjunto se representa mediante una superficie limitada 
+por una línea. En su interior se colocan los elementos del conjunto. Cada porción 
+del plano limitada se nombra con una letra mayúscula.
+El conjunto A está formado por los elementos 1, 2, 3.
+El conjunto B está formado por los elementos a, b, c, d.
+Existe, además, otra forma de representarlos que es 
+entre llaves.
+En estos ejemplos se escribe:
+A = {1, 2, 3}
+B = {a, b, c, d}
+
+
+===== PÁGINA 3 =====
+Otro ejemplo:
+Por Extensión y por Comprensión
+Un conjunto queda perfectamente definido si se conocen con exactitud los elementos que lo 
+integran o que pertenecen a él; es decir, si se nombran todos sus elementos o bien si se usa un 
+enunciado o propiedad que lo identifique.
+Independientemente de la forma en que se lo represente, siempre se usa una letra mayúscula 
+que lo define. Esta letra mayúscula representa a un conjunto específico de elementos.
+Existen dos maneras de definir un conjunto dado:
+a) Por extensión o enumeración: se define nombrando a cada elemento del conjunto.
+b) Por comprensión: se define mediante un enunciado o atributo que representa al conjunto (se 
+busca una frase que represente a la totalidad de elementos sin nombrar a ninguno en particular).
+
+
+===== PÁGINA 4 =====
+Por comprensión Por extensión
+Por comprensión                  Por extensión
+A = {Números dígitos}          A = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}
+B = {Números pares]            B = {2, 4, 6, 8, 10, 12, 14, ...}
+C = {Múltiplos de 5}              C = {5, 10, 15, 20, 25, 30, 35...}
+
+
+===== PÁGINA 5 =====
+SIMBOLOGÍA A UTILIZAR
+Є = PERTENECE
+/ = TAL QUE
+Ø = CONJUNTO VACÍO
+C = SUBCONJUNTO DE
+U = UNIÓN
+∩ = INTERSECCIÓN
+< = MENOR QUE
+> = MAYOR QUE
+⋀ = Y
+V = O

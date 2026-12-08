@@ -1,0 +1,61 @@
+
+
+===== PÁGINA 1 =====
+MÉTODO DEL GRÁFICO: 
+¿CÓMO GRAFICO?: DIVIDO EL TÉRMINO INDEPENDIENTE POR CADA 
+COEFICIENTE DE CADA VARIABLE 
+ 
+Y – 2X = 5 
+2Y + 6X = 20 
+ 
+Ordeno las ecuaciones: 
+ 
+-2X + Y = 5 
+6X + 2Y = 20 
+ 
+ 
+                                    LE DAMOS VALOR A X en la primera ecuación 
+-2X + Y = 5                5/(-2) = -2,5 DE X 
+ 
+                                     LE DAMOS VALOR A Y en la primera ecuación. 
+-2X + Y = 5                5/1 = 5 DE Y  
+ 
+                                     LE DAMOS VALOR A X en la segunda ecuación 
+6X + 2Y = 20            20/6 = 3,3 DE X 
+ 
+                                      LE DAMOS VALOR A Y en la segunda ecuación 
+6X + 2Y = 20            20/2 = 10 DE Y 
+ 
+ 
+Se grafican ambas ecuaciones en un mismo 
+eje cartesiano (X;Y) y la intersección es el 
+resultado. 
+
+
+===== PÁGINA 2 =====
+X: -2,5 Y: 5 
+X: 3,3 Y:10 
+ 
+ 
+ 
+CONJUNTO SOLUCIÓN: X = 1 
+                                         Y = 7 
+VERIFICAR 
+     -2X + Y = 5 
+    -2.1 + 7 = 5 
+      -2 + 7 = 5 
+            5 = 5 
+Practicamos por el 
+método del gráfico: 
+ 
+4X + 3Y = 18      
+5X – 6Y = 3       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

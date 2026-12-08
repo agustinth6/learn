@@ -1,0 +1,344 @@
+
+
+===== PÁGINA 1 =====
+CONJUNTOS NUMÉRICOS 
+Los matemáticos reconocen varios conjuntos de números que comparten ciertas 
+características. Estas categorías son útiles cuando ciertos tipos de números son válidos para 
+valores y variables. Nuestro entendimiento y clasificación de los diferentes conjuntos de 
+números se ha desarrollado durante miles de años. 
+ 
+Números Naturales 
+Los números naturales son los que desde el principio de los tiempos se han utilizado para 
+contar. En la mayoría de países han adoptado los números arábigos, llamados así porque 
+fueron los árabes quienes los introdujeron en Europa, pero fue en la India donde se inventaron. 
+El conjunto de los números naturales se denota como N y se representan así: 
+Los números naturales se caracterizan por dos propiedades: 
+• El número 1 es el primer número natural y cada número natural se forma sumándole 1 al 
+anterior. 
+• Cuando restamos o dividimos dos números naturales, el resultado no es necesariamente un 
+número natural, y por eso decimos que los números naturales no son cerrados respecto estas 
+dos operaciones. En cambio, sí son cerrados respecto a la suma y la multiplicación, es decir, la 
+suma o multiplicación de dos números naturales da siempre como resultado otro número 
+natural. 
+Números Enteros 
+Cuando aparece la necesidad de distinguir unos valores de otros a partir de una posición de 
+referencia es cuando aparecen los números negativos. Por ejemplo, cuando desde el nivel 0 
+(nivel del mar) queremos diferenciar por encima del nivel del mar o por debajo del mar (en las 
+profundidades). O en el caso de las temperaturas, positivas o bajo cero. Así podemos estar a 
+700 metros de altitud (+700), o bucear a 10 metros de profundidad (-10), y podemos estar a 25 
+grados Celsius (+25) o a 5 grados bajo 0 (-5). 
+Para denotar los números negativos añadimos un signo menos delante del número. En 
+definitiva, al conjunto formado por los enteros negativos, el número cero y los enteros 
+positivos (o naturales) lo llamamos conjunto de los números enteros. Se denota con el símbolo 
+Z y se pueden escribir como: 
+
+
+===== PÁGINA 2 =====
+ 
+Los representamos en una recta numérica de la siguiente manera: 
+ 
+Una propiedad importante de los números enteros es que son cerrados respecto a las 
+operaciones de adición, multiplicación y sustracción, es decir, la suma, la resta y la 
+multiplicación de dos números enteros da otro número entero. Nótese que el cociente de dos 
+enteros, por ejemplo 3 y 7, no necesariamente es un entero. Así, la operación división no es 
+cerrada respecto a los números enteros. 
+Números Racionales 
+Los números racionales son los números que resultan de la razón (división) entre dos números 
+enteros. Se denota el conjunto de los números racionales como Q, así que: 
+ 
+El resultado de un número racional puede ser un entero o bien un decimal, ya sea positivo o 
+negativo: 
+  8= 2 entero                                 6 = 1,2 decimal 
+  4                                                    5 
+ 
+Además, entre los decimales puede ser de dos tipos, con un número limitado de cifras que 
+llamaremos decimal finito o bien con un número ilimitado de cifras, que llamaremos decimal 
+periódico:  
+88=3,52 finito                     5=0,555555…=0,5 periódico 
+25                                          9 
+Se llaman periódicos porque en la parte decimal hay una o más cifras que se repiten. Si justo 
+los números que se repiten comienzan a las décimas, los llamamos periódicos puros mientras 
+que en caso contrario los llamamos periódicos mixtos:  
+6,888888 = 6, 8̂ periódico              𝑜                 3,4156262 = 3,41562̂ mixto 
+Obsérvese que todo entero es un número racional, ya que: 5 = 5 
+                                                                                                                        1 
+Los números racionales son cerrados no sólo respecto de las operaciones de adición, 
+multiplicación y sustracción, sino también de la división (excepto por 0). 
+Números Irracionales 
+Hemos visto que cualquier número racional se puede expresar como un número entero, un 
+decimal exacto o un decimal periódico. 
+
+
+===== PÁGINA 3 =====
+Ahora bien, no todos los números decimales son exactos o periódicos, por lo tanto, no 
+todos los números decimales pueden ser expresados como una fracción de dos enteros. 
+Estos números decimales que no son exactos ni periódicos se caracterizan por tener 
+infinitas cifras decimales no periódicas, es decir, que no se acaban nunca y no tienen un 
+patrón de repetición, se los llama números irracionales y se los denota I. Obsérvese que el 
+conjunto de números irracionales es el complementario del conjunto de números 
+racionales. 
+Algunos ejemplos de números irracionales son: √2 ; 𝜋 ; √5
+3
+ 
+donde por ejemplo π proviene de la relación entre la longitud de una circunferencia y su 
+diámetro. 
+Números Reales 
+El conjunto formado por los números racionales y los números irracionales se denomina 
+conjunto de los números reales y se denota como R. 
+Una de las propiedades más importantes de los números reales es poderlos representar 
+por puntos en una línea recta. Se elige un punto llamado origen, para representar el 0, y 
+otro punto, comúnmente a la derecha, para representar el 1. 
+Resulta así de manera natural una correspondencia entre los puntos de la recta y los 
+números reales, es decir, que cada punto de la recta representa un único número real y a 
+cada número real le corresponde un único punto de la recta. Llamamos a esta recta la recta 
+real. En la siguiente imagen se puede ver un ejemplo: 
+ 
+OPERACIONES CON NÚMEROS REALES 
+Sobre el conjunto R se definen dos operaciones elementales: la suma (+) y la 
+multiplicación o producto (·). La suma y el producto de dos números reales es un número 
+real. Además, se verifican las siguientes propiedades: 
+(1) Asociativa: 
+                                                          (𝑎 +𝑏) + 𝑐 = 𝑎 + (𝑏+𝑐)  
+                                                          (𝑎 ∙𝑏) ∙𝑐 = 𝑎 ∙ (𝑏∙𝑐) 
+(2) Conmutativa: 
+                                                             𝑎+𝑏 = 𝑏+𝑎  
+                                                           𝑎 ∙𝑏 = 𝑏∙𝑎 
+(3) Distributiva: 
+                                                            (𝑎 +𝑏) ∙𝑐 = 𝑎 ∙𝑐 +𝑏. 𝑐  
+                                                           𝑐 ∙ (𝑎 +𝑏) = 𝑐 ∙𝑎 +𝑐 ∙𝑏 
+
+
+===== PÁGINA 4 =====
+(4) Elemento neutro: 
+                                                            𝑎+0 = 𝑎 neutro aditivo  
+                                                          𝑎 ∙1=𝑎 neutro multiplicativo 
+(5) Elemento opuesto: 
+                                                           𝑎 + (−𝑎) = 0 
+(6) Elemento inverso: 
+                                                          a . 1  = 1 
+                                                                a 
+Si bien definimos solo la suma y la multiplicación de dos números reales, también podemos 
+hablar de resta (−) y división o cociente ( : ). La resta no es otra cosa que sumar el opuesto de 
+un número. De forma similar, lo que se conoce como división es la multiplicación por un 
+inverso. 
+                                             5 – 3 = 5 + (−3)        𝑦       5 : 3 = 5 ∙ 1 
+                                                                                                          5 
+ 
+EL CERO: 
+La historia del cero no es sencilla. Parece una tontería, pero los antiguos griegos y romanos, 
+célebres ingenieros, no lograron dar un nombre a “la nada”. Ellos no contaban “nada”. Los 
+griegos que desarrollaron la lógica y la geometría, nunca introdujeron el número cero. 
+Los calculistas indios lo definieron como el resultado de sustraer cualquier número de sí 
+mismo. Podemos decir que el cero nació en la India. La palabra “cero” proviene de la 
+traducción de su nombre en sánscrito (una lengua clásica de la India) “shunya” que significa 
+vacío. Parece ser que fue Brahmagupta quien trató el cero como un “número”, no como un 
+mero marcador de posición, y mostró unas reglas para operar con él. 
+Se debe tener un especial cuidado el papel que desempeña el cero en la divisibilidad:  
+𝑎 ∙𝑏 = 0 → 𝑎 = 0         ó        𝑏 = 0      ó    b = 0  
+a = indefinido                     0 = indeterminado 
+0                                              0 
+ 
+POTENCIACIÓN 
+Cuando se multiplica un número natural por sí mismo, por ejemplo 3.3, hay otra manera de 
+expresar ese producto: 32, y se lee "3 al cuadrado" o "3 a la 2". La costumbre de decir "3 al 
+cuadrado" es muy antigua, y la razón por la cual se dice así, tiene que ver con la geometría. 
+Si se tiene un cuadrado cuyo lado mide 3 unidades, su área es 3.3=3² (cuadrado) 
+
+
+===== PÁGINA 5 =====
+                                                         
+  
+El área de cualquier cuadrado es igual al lado multiplicado por sí mismo, es decir, al cuadrado 
+de la medida de su lado. 
+En los tiempos de la Grecia Antigua, gran parte de las ideas matemáticas eran estudiadas a 
+través de la Geometría, y por eso, cuando se quería encontrar una representación geométrica 
+de algo tan sencillo como el producto de dos números, digamos 5.6, lo que hacían era dibujar 
+un rectángulo de lados 5 y 6, y así, veían el producto como el área del rectángulo que acababan 
+de dibujar. 
+También se tiene que 2³, que es igual a 2.2.2, se lee: "2 al cubo", y la razón para esto proviene 
+también de la visión que tenían los griegos de la Matemática asociada a la Geometría. Si 
+𝑡𝑒𝑛𝑒𝑚𝑜𝑠 𝑢𝑛 𝑐𝑢𝑏𝑜 𝑑𝑒 𝑎𝑟𝑖𝑠𝑡𝑎 2: 
+                                              
+ 
+su volumen es igual a 2.2.2=23. Es por esto que aún hoy se lee "2 al cubo" o " 2 elevado al 
+cubo''. 
+El proceso de multiplicar a un número por sí mismo una cierta cantidad de veces, se llama 
+potenciación. Sea n un número real y a un entero positivo. Se define la potencia n-ésima de a 
+de la forma:  
+                                            𝑎𝑛= 𝑎. 𝑎. 𝑎. 𝑎 ……….𝑎 
+Es decir, es el resultado de multiplicar a consigo mismo n veces. En la expresión 𝑎 𝑛𝑛, la base es 
+𝑎 y el exponente es 𝑛. 
+Consideraciones: 
+1. Si la base está elevada a exponente par, la potencia es siempre positiva. 
+2. Si el exponente es impar, la potencia conserva el signo de la base. 
+3. La potenciación no es una operación distributiva sobre la suma o la resta; es decir, en la 
+potenciación se tiene que: 
+                                                    (𝑎 ±𝑏) 𝑛 ≠ 𝑎 𝑛 ± 𝑏𝑛 
+ 
+
+
+===== PÁGINA 6 =====
+Propiedades: 
+1. Potencia de exponente cero 
+                                                                                          𝑎 0 = 1 
+2. Potencia de exponente entero negativo 
+                                                                                         𝑎−𝑛 = 1 
+                                                                                                   𝑎 𝑛 
+3. Multiplicación de potencias de igual base 
+                                                                                        a n  . a m  = a n+m 
+4. División de potencias de igual base 
+                                                                                        𝑎 n = 𝑎 𝑛−𝑚 
+                                                                                        𝑎 𝑚 
+5. Potencia de una potencia 
+                                                                                      (𝑎 𝑛 ) 𝑚 = 𝑎 𝑛.𝑚 
+6. Multiplicación de potencias de igual exponente 
+                                                                                     𝑎 𝑛. 𝑏 𝑛 = (𝑎 . 𝑏) 𝑛 
+7. División de potencias de igual exponente 
+                                                                                    𝑎𝑛 = (𝑎
+𝑏)n 
+                                                                                    b n        
+ 
+Simplificar una expresión donde hay exponentes de números reales, significa cambiarla a 
+otra en que cada número real aparece sólo una vez y todos los exponentes son positivos. 
+Debemos asumir que los denominadores siempre representan números reales diferentes 
+de cero. 
+            
+ 
+ 
+NÚMEROS PRIMOS 
+Se dice que un número es primo cuando sus únicos divisores son él mismo y la unidad. Por 
+ejemplo 5, 7 y 23 son primos. El número 18, en cambio, es compuesto, ya que tiene más 
+divisores (1, 2, 3, 6, 9 y 18). Se puede hacer una lista de números primos con la llamada 
+Criba de Eratóstenes, que consiste en tachar todos los múltiplos de 2 (ya que serán 
+compuestos al ser el 2 un divisor). Después tachamos todos los múltiplos de 3 (por lo 
+mismo). El 4 estará tachado, así que lo saltamos. El 5 está sin tachar, así que tachamos 
+todos los múltiplos de 5. Continuamos este proceso, tachando los múltiplos de los números 
+que no estén tachados. Los números que “sobreviven” a esta criba son los números primos. 
+Los primeros son: 
+                                                                 2 3 5 7 11 13 17 19 23 29 … 
+
+
+===== PÁGINA 7 =====
+Para saber si un número es primo, lo vamos dividiendo por 2, 3, 5… hasta que encontremos 
+una división exacta, en cuyo caso el número sería compuesto, o bien hasta que el cociente 
+de la división sea menor que el divisor. Si hemos llegado a este punto sin encontrar 
+ninguna división exacta, el número dado es primo. 
+ 
+Máximo común divisor: 
+El Máximo Común Divisor es, como su nombre indica, el mayor de los divisores comunes 
+de varios números. Para calcularlo, se descompone cada uno de ellos en factores primos. El 
+MCD es el resultado de multiplicar los factores que se repitan en todas las 
+descomposiciones, afectados por el menor exponente. 
+En el caso de que no se repita ningún factor, el MCD de esos números es 1, y se dice que los 
+números son “primos entre sí”. Por ejemplo, el 18 y el 25 son primos entre sí. Por ejemplo, 
+si queremos hallar el MCD de 36, 60 y 72, descomponemos los tres en factores primos: 
+                                                         36 = 2² . 2² 
+                                                         60 = 2² . 3 . 5  
+                                                        72 =  2³ . 3² 
+Vemos que los únicos factores que se repiten en las tres descomposiciones son el 2 y el 3. Los 
+cogemos con los menores exponentes al que están afectados, por lo que: 
+                                          
+                                                M.C.D. (36, 60, 72) = 2²∙3 = 12 
+ 
+Mínimo común múltiplo: 
+El Mínimo Común Múltiplo es, así mismo, el menor de los múltiplos comunes a varios números. 
+Para calcularlo, descomponemos los números en factores primos, y el MCM es el resultado de 
+multiplicar los factores comunes y los no comunes, afectados por el mayor exponente. Si los 
+números son primos entre sí, el MCM es el producto entre ellos. 
+Por ejemplo, el MCM de 36, 60 y 72, que ya tenemos descompuestos más arriba. Los factores 
+que se repiten son el 2 y el 3, y los que no se repiten, el 5. Los cogemos con los mayores 
+exponentes, es decir, 23, 32 y 5. El MCM es, por lo tanto: 
+                                       
+                                            MCM (36, 60, 72) = 2³∙3²∙5 = 360 
+ 
+RADICACIÓN 
+En el campo de la matemática, se conoce como radicación a la operación que consiste en 
+obtener la raíz de una cifra o de un enunciado. De este modo, la radicación es el proceso que, 
+conociendo el índice y el radicando, permite hallar la raíz. Ésta será la cifra que, una vez 
+elevada al índice, dará como resultado el radicando. 
+
+
+===== PÁGINA 8 =====
+Para comprender estos conceptos, por lo tanto, hay que reconocer las partes que forman un 
+radical. La raíz es el número que, multiplicado la cantidad de veces que indica el índice, da 
+como resultado el radicando. 
+                                                                 
+ 
+Supongamos que nos encontramos con un radical que muestra la raíz cúbica de 8. Tendremos 
+el radicando (8) y el índice o exponente (3, ya que es una raíz cúbica). A través de la radicación, 
+llegamos a la raíz: 2. Esto quiere decir que 2 elevado al cubo (2 x 2 x 2) es igual a 8. 
+Como puede advertirse, la radicación es una operación que resulta inversa a la potenciación: 
+retomando el ejemplo anterior, vemos que multiplicando 2 x 2 x 2 (2 elevado al cubo) llegamos 
+a la raíz cúbica de 8. 
+La radicación es una operación un tanto particular, en cuanto a que no es muy fácil de resolver 
+si no se cuenta con una calculadora o, por el contrario, con habilidades avanzadas para las 
+matemáticas. Mientras que, si vemos una suma, una resta o una multiplicación podemos 
+proceder a efectuarlas en una hoja haciendo uso de técnicas básicas, la radicación puede 
+dejarnos perplejos dado que a simple vista no parece haber modo de relacionar su radicando 
+con el índice para obtener un resultado. 
+Como si fuera poco, la manera efectiva de calcular una raíz es a través de las funciones 
+exponencial (la función real que consiste en elevar el número de Euler, 2,71828 
+aproximadamente, a la x) y logaritmo (se aplica a un número en una base determinada y es el 
+exponente al que se debe elevar la base para dar dicho número), conceptos que la mayoría de 
+la gente no domina y para lo cual es casi indispensable una calculadora o un ordenador. 
+Consideraciones: 
+1. Si el radicando es igual a 0, entonces: 
+                                                                          √𝑎
+𝑛
+ = 0 
+ 
+2.  Si el radicando es mayor a 0 y el índice impar, la raíz siempre es positiva: 
+                                                                          √64
+3
+ = 4 ya que 4³ es 64 
+ 
+3. Si el radicando es mayor a 0 y el índice par, la raíz siempre tiene doble signo: 
+                                                                          √16
+4
+ = ± 2 ya que 24 = 16 y (-2)4 = 16 
+ 
+4. Si el radicando es menor a 0 y el índice impar, la raíz siempre es negativa: 
+                                                              √−27
+3
+ = −3 ya que (−3) ³ = −27 
+ 
+5. Si el radicando es menor a 0 y el índice par, la raíz es imaginaria: 
+                                                             √−36
+2
+ = no tiene solución en reales. 
+
+
+===== PÁGINA 9 =====
+Propiedades: 
+1. Raíz de un producto 
+                                                       √𝑎 . 𝑏
+2
+ =√𝑎 √𝑏 
+2. Raíz de un cociente 
+                                                     √𝑎 
+𝑏
+2
+= √𝑎  
+                                                              √𝑏 
+3. Potencia de una raíz 
+                                                  ( √𝑎
+𝑛
+ ) m = √𝑎 𝑚
+𝑛
+ 
+4. Raíz de una raíz 
+                                                 √√𝑎 
+𝑛
+𝑚
+  =  
+√𝑎
+𝑚.𝑛
+ 
+ 
+A veces resulta más cómodo tratar a las raíces como potencias. En este caso, las 
+potencias serán del tipo fraccionarias, y podremos aplicar todas las propiedades de la 
+potenciación vistas anteriormente. 
+1) El radicando pasa a ser la base de la potencia. 
+2) El exponente del radicando pasa a ser el numerador de la potencia. 
+3) El índice pasa a ser el denominador de la potencia. 
+                                                    

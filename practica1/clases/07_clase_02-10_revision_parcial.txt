@@ -1,0 +1,257 @@
+CLASE DEL 2/10/2026 — REVISIÓN DEL PRIMER PARCIAL
+Corrección del examen real, tema por tema
+Duración: 1:00:25
+=====================================================================
+
+*** ESTE ES EL DOCUMENTO MÁS IMPORTANTE: ES LA CORRECCIÓN DEL PARCIAL REAL ***
+
+=====================================================================
+ESTRUCTURA DEL EXAMEN (reconstruida de la corrección)
+=====================================================================
+El parcial tiene DOS TEMAS (Tema 1 y Tema 2), con la misma estructura:
+  - Preguntas de TEORÍA (V/F o múltiple opción)
+  - OPERACIONES CON CONJUNTOS + Diagrama de Venn
+  - INECUACIONES (con y sin valor absoluto)
+  - SISTEMA DE ECUACIONES (situación problemática, plantear y resolver)
+  - CONJUNTO PARTE y PRODUCTO CARTESIANO
+  - Un último problema de ecuaciones (el más difícil)
+
+=====================================================================
+PREGUNTAS DE TEORÍA — TEXTUALES DEL PARCIAL
+=====================================================================
+
+[TEMA 1]
+1) "Todo número que puede [expresarse] como un cociente de dos números
+   enteros es considerado un número racional. ¿Sí o no?"
+   → VERDADERO.
+
+2) "¿Qué representa formalmente el producto cartesiano A × B entre dos
+   conjuntos?"
+   Opciones: a) la unión de todos los elementos de A y B
+             b) el conjunto formado por los pares ordenados (a,b) tales que
+                a ∈ A y b ∈ B
+             c) la cantidad de subconjuntos posibles que se pueden formar
+                combinando A y B
+   → La B. "El producto cartesiano es el resultado de los pares ordenados,
+     es la multiplicación que se da entre los conjuntos en donde ubicamos
+     pares ordenados y lo llevamos al eje cartesiano."
+
+3) "El valor absoluto de cualquier número real resulta siempre un valor
+   mayor o igual a cero." → VERDADERO.
+   "El valor absoluto es la DISTANCIA A CERO, de un lado y del otro."
+   [Se vio en INECUACIONES, con el archivo compartido en el aula virtual.]
+
+4) "La representación del conjunto vacío no posee ningún subconjunto dentro
+   de su conjunto parte." → FALSO.
+   "Si el conjunto está vacío y tengo que analizar el conjunto parte de ese
+   conjunto vacío, va a poseer ese mismo conjunto: su propio conjunto, que
+   será el vacío." [P(∅) = {∅}, tiene 1 elemento → 2⁰ = 1]
+   La profesora la llamó "capciosa" y "confusa".
+
+[TEMA 2]
+5) "Si un conjunto finito A tiene n elementos, la cardinalidad de su
+   conjunto potencia (conjunto parte) de A se calcula como:"
+   Opciones: 2·n  /  n²  /  2ⁿ
+   → 2ⁿ. "Muchos se tentaron con n²" — ERROR MUY FRECUENTE.
+
+6) "La intersección de dos conjuntos A ∩ B está formada únicamente por los
+   elementos que pertenecen al conjunto A, pero no pertenecen al conjunto B."
+   → FALSO. "Tienen que pertenecer a AMBOS para que sea intersección."
+   [Eso describe A − B, no A ∩ B.]
+
+7) "En un sistema de ecuaciones lineales compatible determinado, las rectas
+   en el plano cartesiano se intersecan en un único punto." → VERDADERO.
+
+8) "Intervalo abierto: ¿los extremos están incluidos?" → NO.
+   "Muchos marcaron [mal]." ERROR FRECUENTE.
+
+=====================================================================
+OPERACIONES CON CONJUNTOS — EJERCICIO REAL DEL PARCIAL
+=====================================================================
+
+[TEMA 1] Club deportivo: encuesta sobre talleres de verano.
+  65 socios se inscribieron en tenis, 45 en natación, 18 en AMBOS talleres.
+  "En cada caso indique qué método utiliza. Representa la situación en el
+   diagrama de Venn."
+
+  *** ACLARACIÓN CLAVE SOBRE LA INTERPRETACIÓN ***
+  Los 18 que se inscribieron en ambos están DENTRO de los 65 y DENTRO de los
+  45. NO son 18 aparte.
+  "Yo cuando te digo hay 65 que se inscribieron a tenis y 45 a natación,
+   te estoy hablando de las inscripciones que hay en ese club... Y hay 18 que
+   se inscribieron a ambos. ¿Dónde están esos 18? Dentro de los 45 y dentro
+   de los 65, porque ya te estoy condicionando."
+  → Si ponés 65 en un círculo, 45 en el otro y 18 en el medio, ESTÁ MAL:
+    "me estaría sobrando información. Ahí yo tacho, si me ponen eso yo lo
+    tacho."
+  → Zonas correctas: sólo tenis = 65 − 18 = 47; sólo natación = 45 − 18 = 27;
+    ambos = 18.
+
+  Preguntas:
+  a) "¿Cuántos socios se inscribieron en AL MENOS UNO de los dos talleres?"
+     → UNIÓN. "Al menos uno" = uno o más (pueden ser los dos).
+     Total = 47 + 27 + 18 = 92.
+  b) "¿Cuántos socios se inscribieron EXCLUSIVAMENTE a uno solo?"
+     → DIFERENCIA SIMÉTRICA o RESTA. "Cualquiera de las dos era válida."
+     "En la primera dice 'al menos en uno de los dos': pudieron haberse
+     inscrito a los dos, pero al menos en uno están. En la otra me dice
+     cuántos se inscribieron exclusivamente a uno solo."
+  *** "UNO DE LOS DOS" ≠ "AL MENOS UNO" ***
+     "Al menos uno" = uno o más. "Uno de los dos" = sólo uno.
+     "Si no, diría cuántos socios se inscribieron en uno de los dos talleres.
+     Ahí sí es uno."
+
+[TEMA 2] Distribuidora de tecnología: plataformas de streaming.
+  80 clientes usaron el servicio alfa, 55 el servicio beta, 30 usaron AMBAS.
+  a) Alfa en total = 80 (la intersección ya está adentro).
+     Beta en total = 55.
+     Zonas: sólo alfa = 50, sólo beta = 25, ambos = 30.
+  b) "¿Cuántos consumen AL MENOS una de las dos plataformas?"
+     → UNIÓN = 50 + 25 + 30 = 105.
+     [Ojo: NO es 80 + 55 = 135, "tendrías duplicada la información de estos
+     30".]
+  c) "¿Cuántos consumen ÚNICAMENTE el servicio alfa o el beta?"
+     → DIFERENCIA SIMÉTRICA o DIFERENCIA DE CONJUNTOS. Las dos válidas.
+
+  [La profesora admitió: "me estoy dando cuenta que hice la misma pregunta en
+   operaciones con conjuntos de los dos temas... Siempre suelo preguntar en
+   una complemento y en la otra unión, y acá hice las mismas preguntas."]
+
+=====================================================================
+INECUACIONES — ¡OJO: ESTO NO ESTÁ EN EL MATERIAL QUE ME PASARON!
+=====================================================================
+
+[TEMA 1] Inecuación con MENOR QUE.
+  → Resultado: un INTERVALO CERRADO en ambos extremos.
+  "Cuando es MENOR siempre me da un intervalo CERRADO en ambos lados porque
+   es un grupo de números, desde acá hasta acá. Cuando es MAYOR sí me tiende
+   a infinito."
+
+  *** CÓMO SE GRAFICA ***
+  "Vos lo que tenés que ubicar en la línea es el RESULTADO de todo esto.
+   Calculás todo y llevás el RESULTADO a la recta numérica."
+  [Un alumno preguntaba dónde ubicar el "2x − 7" en la recta: NO se ubica eso,
+   se ubica el resultado.]
+
+[TEMA 2] Inecuación con MAYOR QUE.
+  → Resultado: intervalo ABIERTO (los dos extremos abiertos).
+  "Le falta el igual, así que la respuesta va a tener los extremos abiertos.
+   Podría ser semiabierto porque uno tiende a infinito, pero en tal caso los
+   dos extremos van a ser abiertos."
+
+  *** INECUACIÓN CON VALOR ABSOLUTO *** (aparece en el parcial)
+  "Cuando está representada entre módulos, entre valor absoluto... ¿cómo hago
+   yo para sacar esos palitos? Si yo no sé qué signo tiene lo que tiene
+   adentro, lo interpreto o lo trabajo de las DOS formas."
+  Procedimiento con UNIÓN:
+    1. Dejo la parte del módulo igual en las dos ramas.
+    2. Rama A: cambio el signo al resto (el "mayor" pasa a "menor" y el
+       número cambia de signo).
+    3. Rama B: dejo todo como está.
+    4. UNIÓN de las dos respuestas.
+  Ejemplo del parcial: |3x + 1| > 8  →  se resuelve como
+     3x + 1 < −8   Ó   3x + 1 > 8   y se da la UNIÓN.
+  "Como no sé cuál es la respuesta, doy ambas."
+  "El que se representa con la unión: hago de un lado, dejo la parte del
+   módulo tal cual y cambio el signo al resto... unión la otra parte de la
+   inecuación, dejo el módulo como está y dejo el resultado después del
+   módulo también como está."
+
+=====================================================================
+SISTEMA DE ECUACIONES — LAS DOS SITUACIONES PROBLEMÁTICAS DEL PARCIAL
+=====================================================================
+
+[TEMA 1] Centro de logística. "Un centro de logística debe empaquetar 80
+cajas en total para un envío, distribuidas en dos categorías: caja de tipo 1
+(livianas) y tipo 2 (pesadas). Por requerimiento del cliente, la cantidad de
+cajas de tipo 1 debe SUPERAR EN 20 UNIDADES a la cantidad de cajas de tipo 2.
+Plantee el sistema de ecuación y determine cuántas cajas de cada tipo."
+
+  Variables: x = cajas livianas, y = cajas pesadas.
+  Sistema:  x + y = 80
+            x = y + 20        [o y = x + 20, según cómo se interprete:
+                               "lo tomo válido la interpretación"]
+  Resultado: 50 y 30.
+
+  *** CÓMO ELEGIR LAS VARIABLES ***
+  "Yo tengo que encontrar la variable en cuanto a lo que me pide que
+   determine. MI PREGUNTA ME ACOMODA LA RESPUESTA."
+
+  *** CÓMO TRADUCIR "SUPERA EN 20" ***
+  "Una de las dos tiene que ser 20 más grande que la otra. ¿Cómo hago en
+   matemática para decir que es 20 más grande? Bueno, 20 más."
+
+[TEMA 2] Ferretería. "Una ferretería vendió en un día un total de 45
+herramientas entre destornilladores y pinzas, logrando una recaudación de
+$30.000. Sabiendo que el precio unitario de cada destornillador es de $500 y
+de cada pinza es de $800, calcule cuántos destornilladores y cuántas pinzas
+se vendieron."
+
+  [La profesora confesó: "después yo cambié el número, 30, porque el 31 me
+   daba con decimal y la verdad que fue complejo el decimal ese, así que pero
+   bueno, TODOS LO HICIERON CON 31.000".]
+
+=====================================================================
+CONJUNTO PARTE Y PRODUCTO CARTESIANO
+=====================================================================
+- "Determine cuántos subconjuntos se pueden armar de este conjunto" →
+  "La CARDINALIDAD. 2 a la n."
+- "Halla el producto cartesiano entre P y Q" → 20 pares ordenados.
+  "Si me pide P × Q, arranco primero por P y sigo con Q."
+
+  *** ERROR MASIVO EN EL PARCIAL ***
+  Tema 2 pedía "halla el producto cartesiano entre Y × X" (la Y a la
+  izquierda).
+  "Varios corregí que hicieron X × Y, cuando claramente te dice que la Y va
+  a la izquierda."
+  "Muchos, pero muchos corregí de (0,2), (0,4), (3,2), (3,4)... al revés."
+  → LEER EL ORDEN: el primero del par sale del PRIMER conjunto del producto.
+
+=====================================================================
+EL ÚLTIMO PROBLEMA — EL MÁS DIFÍCIL (con DESCUENTO)
+=====================================================================
+[Texto] "Dos amigos fueron al cine y compraron entradas y un combo de
+comidas. La primera persona compró 1 entrada y 3 combos pequeños y gastó un
+total de $11. La segunda persona compró 4 entradas, pero utilizó un descuento
+de 2 combos pequeños que tenía acumulado en la tarjeta de beneficios.
+Después de aplicar ese descuento pagó $2. ¿Cuál fue el precio de cada entrada
+y cada combo?"
+
+  Variables: x = precio de la entrada, y = precio del combo.
+  Sistema:  x + 3y = 11
+            4x − 2y = 2
+
+  *** LA CLAVE: EL DESCUENTO VA CON SIGNO MENOS ***
+  "¿Con qué signo te viene el descuento? El menos."
+  "No importa que yo sepa la fracción, simplemente era −2y."
+  "En la primera ecuación 1x + 3y = 11: ¿qué es x? Entrada. ¿Qué es y? Combo.
+   Entonces en la otra tenés 4 entradas, así que 4 sería x, y tenés 2 combos.
+   Pero los combos en este caso vienen en NEGATIVO porque obtuviste descuento."
+
+  "Ahí se pudrió todo" / "me la re compliqué y por eso no [lo hice]".
+  Fue el ejercicio que más gente dejó en blanco.
+
+=====================================================================
+QUÉ DIJO SOBRE EL RECUPERATORIO
+=====================================================================
+"No va a ser mucho más que esto el recuperatorio, así que bueno, todo sirve
+para analizar, para prestar atención."
+
+=====================================================================
+LOS ERRORES QUE ELLA MARCÓ EXPLÍCITAMENTE
+=====================================================================
+1. Cardinalidad del conjunto parte: poner n² en vez de 2ⁿ. [muchos]
+2. Intervalo abierto: decir que los extremos están incluidos. [muchos]
+3. Producto cartesiano: invertir el orden de los conjuntos. [muchos]
+4. Diagrama de Venn: sumar la intersección en vez de restarla. [varios]
+5. "Al menos uno" confundido con "uno de los dos".
+6. Descuento: no saber que va con signo negativo. [el ejercicio 6]
+7. Conjuntos: pensar que los 18 de la intersección son "aparte".
+
+=====================================================================
+NOTAS / CONTEXTO
+=====================================================================
+- El parcial tuvo "Tema 1" y "Tema 2", con ejercicios distintos pero la misma
+  estructura.
+- La profesora comparte la resolución del examen y las notas.
+- Materia de 1er cuatrimestre, IFTS N.º 11.
